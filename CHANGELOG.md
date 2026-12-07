@@ -19,6 +19,7 @@
 - Fixed: Jellyfin 12 settings "Save" button not in comic style; server name squashed; original title unreadable; Media Bar Play button clipped on hover
 - "Skip intro" button and login title in comic style
 - Posters and square cards now have a thin blue shadow at rest; more room above card titles so accents no longer touch the shadow
+- Bangers titles also under horizontal and square cards (Continue Watching, Next Up, recently added)
 
 ### Project
 - Separate English and French READMEs, installation guide, contributing guide, color swatches
@@ -45,6 +46,7 @@
 - Corrigé : bouton « Sauvegarder » des réglages Jellyfin 12 hors style BD ; nom du serveur écrasé ; titre original illisible ; bouton Lecture de Media Bar coupé au survol
 - Bouton « Passer l'intro » et titre de connexion en style BD
 - Ombre bleue fine au repos sur les affiches et cartes carrées ; plus d'espace au-dessus des titres pour que les accents ne touchent plus l'ombre
+- Titres en Bangers aussi sous les cartes horizontales et carrées (Continuer à regarder, À suivre, ajouts récents)
 
 **Projet**
 - README anglais et français séparés, guide d'installation, guide de contribution, pastilles de couleur

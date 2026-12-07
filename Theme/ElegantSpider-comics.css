@@ -307,11 +307,23 @@ textarea,
     padding-top: 0.5em;
 }
 
-/* --------------------- Titres sous les affiches en Bangers --------------------- */
+/* --------------------- Titres sous les cartes (verticales, horizontales, carrées) en Bangers --------------------- */
 .portraitCard .cardText-first,
 .overflowPortraitCard .cardText-first,
+.backdropCard .cardText-first,
+.overflowBackdropCard .cardText-first,
+.smallBackdropCard .cardText-first,
+.overflowSmallBackdropCard .cardText-first,
+.squareCard .cardText-first,
+.overflowSquareCard .cardText-first,
 .portraitCard .cardText-first a,
-.overflowPortraitCard .cardText-first a {
+.overflowPortraitCard .cardText-first a,
+.backdropCard .cardText-first a,
+.overflowBackdropCard .cardText-first a,
+.smallBackdropCard .cardText-first a,
+.overflowSmallBackdropCard .cardText-first a,
+.squareCard .cardText-first a,
+.overflowSquareCard .cardText-first a {
     font-family: var(--es-comic);
     font-weight: 400;
     font-size: 1.05rem;
