@@ -92,7 +92,8 @@ textarea,
 /* ======================== BOUTONS ======================== */
 /* --------------------- Lecture et valider : rouge, contour blanc, ombre bleue --------------------- */
 .btnPlay.detailButton,
-.button-submit {
+.button-submit,
+.upNextContainer .btnStartNow {
     background-color: var(--es-red);
     border: 2px solid #fff;
     box-shadow: var(--es-hard-shadow);
@@ -100,9 +101,16 @@ textarea,
 }
 
 /* ElegantFin impose le fond et la bordure des boutons de validation en !important */
-.button-submit {
+.button-submit,
+.upNextContainer .btnStartNow {
     background: var(--es-red) !important;
     border: 2px solid #fff !important;
+}
+
+/* « Commencer maintenant » (épisode suivant) : rouge vif au survol */
+.upNextContainer .btnStartNow:hover,
+.upNextContainer .btnStartNow:focus-visible {
+    background: var(--es-red-hover) !important;
 }
 
 /* --------------------- « Sauvegarder » des réglages de Jellyfin 12 (autre type de bouton) : même style --------------------- */
@@ -139,7 +147,8 @@ textarea,
 }
 
 .btnPlay.detailButton:hover,
-.button-submit:hover {
+.button-submit:hover,
+.upNextContainer .btnStartNow:hover {
     transform: translate(-2px, -2px);
     box-shadow: var(--es-hard-shadow-big);
 }
@@ -149,7 +158,8 @@ textarea,
 }
 
 .btnPlay.detailButton:active,
-.button-submit:active {
+.button-submit:active,
+.upNextContainer .btnStartNow:active {
     transform: scale(0.96);
     box-shadow: var(--es-hard-shadow);
 }

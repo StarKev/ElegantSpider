@@ -164,6 +164,12 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     background-color: var(--es-red-dark);
 }
 
+/* --------------------- Épisode suivant : « Commencer maintenant » réagit au survol (ElegantFin fige le fond en !important) --------------------- */
+.upNextContainer .btnStartNow:hover,
+.upNextContainer .btnStartNow:focus-visible {
+    background: var(--es-red) !important;
+}
+
 /* --------------------- Barres de défilement assorties --------------------- */
 ::-webkit-scrollbar-thumb {
     background: var(--es-red-dark);
