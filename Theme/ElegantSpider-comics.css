@@ -280,13 +280,13 @@ textarea,
     transform: none;
 }
 
-/* --------------------- Affiches (films, séries, albums) : sans cadre au repos, ombre bleue seulement au survol --------------------- */
+/* --------------------- Affiches (films, séries, albums) : sans cadre, ombre bleue fine au repos et plus marquée au survol --------------------- */
 .portraitCard .cardBox:not(.visualCardBox) .cardScalable,
 .overflowPortraitCard .cardBox:not(.visualCardBox) .cardScalable,
 .squareCard .cardBox:not(.visualCardBox) .cardScalable,
 .overflowSquareCard .cardBox:not(.visualCardBox) .cardScalable {
     border-color: transparent !important;
-    box-shadow: none;
+    box-shadow: 3px 3px 0 rgb(var(--es-blue-rgb) / 0.75);
 }
 
 @media (hover: hover) {
@@ -300,6 +300,11 @@ textarea,
         border-color: transparent !important;
         box-shadow: 6px 6px 0 var(--es-blue);
     }
+}
+
+/* --------------------- Espace sous les cartes : les accents et les points des titres ne touchent pas l'ombre --------------------- */
+.card .cardBox:not(.visualCardBox) .cardText-first {
+    padding-top: 0.5em;
 }
 
 /* --------------------- Titres sous les affiches en Bangers --------------------- */
