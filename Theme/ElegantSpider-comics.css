@@ -71,6 +71,21 @@ textarea,
     text-transform: uppercase;
     text-shadow: 3px 3px 0 var(--es-blue);
 }
+/* Marge pour les lettres penchées et l'ombre : ElegantFin coupe ce qui dépasse du titre */
+.nameContainer > h1.itemName a,
+.nameContainer > h1.itemName bdi,
+.nameContainer > h1.parentName a,
+.nameContainer > h1.parentName bdi {
+    padding-inline: 0.1em 0.2em;
+}
+
+/* --------------------- Titre original (en petit) : police de texte, sinon illisible --------------------- */
+.itemName.originalTitle {
+    font-family: inherit;
+    letter-spacing: normal;
+    text-transform: none;
+    text-shadow: none;
+}
 /* ================================================= */
 
 
@@ -88,6 +103,21 @@ textarea,
 .button-submit {
     background: var(--es-red) !important;
     border: 2px solid #fff !important;
+}
+
+/* --------------------- « Sauvegarder » des réglages de Jellyfin 12 (autre type de bouton) : même style --------------------- */
+.MuiButton-contained.MuiButton-colorPrimary:not(.MuiButtonGroup-grouped) {
+    background: var(--es-red) !important;
+    border: 2px solid #fff !important;
+    box-shadow: var(--es-hard-shadow);
+    font-family: var(--es-comic);
+    font-weight: 400;
+    font-size: 1.15rem;
+    letter-spacing: 0.06em;
+}
+
+.MuiButton-contained.MuiButton-colorPrimary:not(.MuiButtonGroup-grouped):hover {
+    box-shadow: var(--es-hard-shadow-big);
 }
 
 /* --------------------- Boutons secondaires (Programmes, Guide...) : bleu translucide --------------------- */
@@ -142,6 +172,13 @@ textarea,
     box-shadow: var(--es-hard-shadow);
 }
 
+/* --------------------- Nom du serveur : le compagnon jf12 le met en gras et resserré, ce qui écrase Bangers --------------------- */
+.MuiAppBar-root a.MuiButton-root.MuiButton-text[href="#/"] {
+    font-weight: 400;
+    font-size: 1.5rem;
+    letter-spacing: 0.06em;
+}
+
 /* --------------------- Onglets (Favoris, Films, Séries...) : texte nu, onglet actif rouge avec ombre bleue --------------------- */
 .MuiAppBar-root a.MuiButton-colorInherit {
     background: transparent !important;
@@ -178,6 +215,11 @@ textarea,
     font-weight: 400;
     font-size: 1.15em;
     letter-spacing: 0.06em;
+}
+
+/* Pas de glissement au survol : le bouton touche le bord de son cadre, qui le coupait */
+.button-container .play-button:hover {
+    transform: none;
 }
 
 /* L'icône de lecture est un mot (play_arrow) changé en pictogramme : ni majuscules ni espacement */

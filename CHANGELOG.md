@@ -16,6 +16,7 @@
 - Fixed: section title size ignored; show and episode titles not in Bangers
 - Fixed: mini play button hover; red-to-blue gradient now also on mobile
 - Fixed: Media Bar play icon could turn into text; square cards missed the focus shadow
+- Fixed: Jellyfin 12 settings "Save" button not in comic style; server name squashed; original title unreadable; Media Bar Play button clipped on hover
 - "Skip intro" button and login title in comic style
 
 ### Project
@@ -40,6 +41,7 @@
 - Corrigé : taille des titres de sections ignorée ; titres de séries et d'épisodes pas en Bangers
 - Corrigé : survol du mini bouton lecture ; dégradé rouge vers bleu aussi sur mobile
 - Corrigé : l'icône lecture de Media Bar pouvait s'afficher en texte ; ombre de sélection manquante sur les cartes carrées
+- Corrigé : bouton « Sauvegarder » des réglages Jellyfin 12 hors style BD ; nom du serveur écrasé ; titre original illisible ; bouton Lecture de Media Bar coupé au survol
 - Bouton « Passer l'intro » et titre de connexion en style BD
 
 **Projet**
