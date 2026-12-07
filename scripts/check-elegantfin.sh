@@ -2,9 +2,19 @@
 # ======================== CONFIGURATION ========================
 set -euo pipefail
 
+# Lus directement sur GitHub : jsDelivr refuse parfois (403) les serveurs de GitHub Actions
 UPSTREAM_URLS=(
-    "https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css"
-    "https://cdn.jsdelivr.net/gh/mihaif7/elegantfin-jf12@main/Theme/ElegantFin-jf12-modern-latest.css"
+    "https://raw.githubusercontent.com/lscambo13/ElegantFin/main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css"
+    "https://raw.githubusercontent.com/mihaif7/elegantfin-jf12/main/Theme/ElegantFin-jf12-modern-latest.css"
+    "https://raw.githubusercontent.com/lscambo13/ElegantFin/main/Theme/assets/add-ons/media-bar-plugin-support-latest-min.css"
+)
+# Classes d'ElegantFin / jf12 / Media Bar sur lesquelles le thème et l'extension BD s'appuient
+UPSTREAM_CLASSES=(
+    backgroundContainer withBackdrop withSectionTabs loginPage manualLoginForm visualLoginForm
+    detailRibbon skip-button sectionTitle nameContainer parentName itemName
+    cardScalable visualCardBox card-hoverable itemProgressBarForeground cardOverlayFab-primary cardOverlayButton-br
+    detailButton btnPlay button-submit raised MuiAppBar-root MuiButton-colorPrimary
+    button-container play-button detail-button favorite-button
 )
 THEME_FILE="${1:-Theme/ElegantSpider-latest.css}"
 shift || true
@@ -18,7 +28,14 @@ fetch_upstream() {
     if (( ${#UPSTREAM_FILES[@]} )); then
         cat "${UPSTREAM_FILES[@]}"
     else
-        for url in "${UPSTREAM_URLS[@]}"; do curl -fsSL "$url"; echo; done
+        for url in "${UPSTREAM_URLS[@]}"; do
+            # --retry-all-errors : une coupure passagère ne doit pas faire échouer le contrôle
+            if ! curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "$url"; then
+                echo "Téléchargement impossible : $url" >&2
+                return 1 # sans ça, un échec passerait inaperçu dans la boucle
+            fi
+            echo
+        done
     fi
 }
 
@@ -41,12 +58,16 @@ while read -r var; do
     grep -qE -- "${var}:" <<< "$upstream_css" || missing+=("$var")
 done < <(theme_variables)
 
+for class in "${UPSTREAM_CLASSES[@]}"; do
+    grep -qE -- "[.#]${class}([^A-Za-z0-9_-]|$)" <<< "$upstream_css" || missing+=("classe ${class}")
+done
+
 if (( ${#missing[@]} )); then
-    echo "Variables introuvables chez ElegantFin / jf12 :"
+    echo "Variables ou classes introuvables chez ElegantFin / jf12 :"
     printf '  %s\n' "${missing[@]}"
     printf '%s\n' "${missing[@]}" > missing-variables.txt
     exit 1
 fi
 
-echo "Toutes les variables utilisées par ElegantSpider existent toujours."
+echo "Toutes les variables et classes surveillées existent toujours."
 # =================================================

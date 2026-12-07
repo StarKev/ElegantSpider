@@ -2,75 +2,120 @@
 
 <h1 align="center">
 <br>
-<a href="https://github.com/StarKev"><img src="assets/logo.png" alt="ElegantSpider Icon" width="240"></a>
+<a href="https://github.com/StarKev"><img src="./assets/logo.png" alt="ElegantSpider icon" width="140"></a>
 <br>
 <b>ElegantSpider</b>
 <br>
 </h1>
 
-[![Version](https://img.shields.io/badge/version-1.1.0-E5172B.svg)](https://github.com/StarKev/ElegantSpider/releases)
-[![Jellyfin](https://img.shields.io/badge/Jellyfin-12-00A4DC.svg)](https://jellyfin.org/)
-[![ElegantFin](https://img.shields.io/badge/ElegantFin-v26.09.05%2B-1F3A8A.svg)](https://github.com/lscambo13/ElegantFin)
-[![License](https://img.shields.io/badge/license-GPL--2.0-lightgrey.svg)](LICENSE)
+**English** · [Français](./README.fr.md)
 
-[English](#english) | [Français](#français)
+[![Version](https://img.shields.io/badge/version-1.2.0-E8172C.svg)](https://github.com/StarKev/ElegantSpider/releases)
+[![Jellyfin](https://img.shields.io/badge/Jellyfin-12-00A4DC.svg)](https://jellyfin.org/)
+[![ElegantFin](https://img.shields.io/badge/ElegantFin-v26.09.05%2B-1D4FD7.svg)](https://github.com/lscambo13/ElegantFin)
+[![jsDelivr](https://img.shields.io/jsdelivr/gh/hm/StarKev/ElegantSpider?label=jsDelivr%20hits&color=E8172C)](https://www.jsdelivr.com/package/gh/StarKev/ElegantSpider)
+[![License](https://img.shields.io/badge/license-GPL--2.0-lightgrey.svg)](./LICENSE)
+
+[**Install**](#installation--usage) · [**Features**](#features) · [**Colors**](#colors) · [**Documentation**](#documentation) · [**Changelog**](./CHANGELOG.md)
 
 </div>
 
 ---
 
-# English
-
 ## Description
 
-**ElegantSpider** is a red & midnight-blue color theme for **Jellyfin**, inspired by Spider-Man's colors and built as a layer on top of **[ElegantFin](https://github.com/lscambo13/ElegantFin)**.
+**ElegantSpider** is a red and midnight-blue color theme for **Jellyfin**, inspired by Spider-Man's colors and built as a layer on top of **[ElegantFin](https://github.com/lscambo13/ElegantFin)**.
 
-It does not fork or replace ElegantFin: it only overrides its CSS color variables. Every layout, animation, and fix still comes from upstream, so ElegantFin updates keep arriving automatically.
+It does not copy or replace ElegantFin: it overrides its color variables and fixes the few colors ElegantFin writes directly. Layout, animations and upstream fixes still come from ElegantFin, so its updates keep arriving automatically. ElegantSpider is a fan theme and contains no official logo or artwork.
 
-It works with Jellyfin 12's **Modern** layout through the **[ElegantFin for Jellyfin 12](https://github.com/mihaif7/elegantfin-jf12)** companion stylesheet.
+## How it works
+
+1. **ElegantFin** gives Jellyfin its modern layout.
+2. The **[jf12 companion](https://github.com/mihaif7/elegantfin-jf12)** adapts it to the Jellyfin 12 Modern layout.
+3. **ElegantSpider**, loaded last, recolors everything in red and midnight blue and adds two web watermarks. The optional **comics add-on** goes further with comic-book fonts, buttons and card shadows.
 
 ## Features
 
 | # | Feature | Description |
 |---|---------|-------------|
-| 1 | Midnight background | Deep navy gradient with a red glow (top right) and a blue glow (bottom left) |
-| 2 | Web watermark | Subtle spider-web patterns in the top-right and bottom-left corners, drawn in pure SVG |
-| 3 | Red accent | Play buttons, checkboxes, active tabs, and highlights in vivid red |
-| 4 | Progress bars | Resume bars and player seek bar in red |
-| 5 | Card hover glow | Red outline and soft glow when hovering posters (desktop) |
-| 6 | Matching surfaces | Header, drawer, menus, borders, and tables tinted navy |
-| 7 | Scrollbars | Red scrollbars that match the theme |
-| 8 | Easy tuning | Three palette variables to recolor the whole theme |
-| 9 | Lightweight | ~100 lines, no images to download, no JavaScript |
+| 1 | Midnight background | Navy gradient with a red glow (top right) and a blue glow (bottom left) |
+| 2 | Web watermarks | Two spider webs (top right and bottom left) drawn in SVG, smaller on narrow screens, kept over backdrop images |
+| 3 | Red accent | Play buttons, active tabs and checkboxes in vivid red |
+| 4 | Red progress | Resume bars and player seek bar |
+| 5 | Card hover | Red outline and soft glow on posters (desktop) |
+| 6 | Matching surfaces | Header, drawer, menus, login box, borders and tables tinted navy |
+| 7 | Comics add-on | Bangers titles, Outfit text, comic buttons, hard blue shadows, red-to-blue progress |
+| 8 | Customizable | A few `--es-*` variables recolor the theme |
+| 9 | Lightweight | No image to download, no JavaScript |
 
-## Compatibility
+## Colors
 
-| Component | Supported versions |
-|-----------|--------------------|
-| Jellyfin | 12.0, Modern and Legacy layouts |
-| ElegantFin | v26.09.05 or later |
-| Clients | Web browsers, Jellyfin Android app, webOS app |
-| Theme mode | `Dark` (User Settings → Display → Theme) |
+| Preview | Color | Code | Variable | Used for |
+|:---:|---|---|---|---|
+| <img src="./assets/colors/red.svg" alt="Red" width="96"> | Red | `#e8172c` | `--es-red` | Main accent: Play buttons, active tabs, progress |
+| <img src="./assets/colors/red-hover.svg" alt="Hover red" width="96"> | Hover red | `#f53d50` | `--es-red-hover` | Accent on hover |
+| <img src="./assets/colors/red-dark.svg" alt="Dark red" width="96"> | Dark red | `#8f1421` | `--es-red-dark` | Submit buttons and scrollbars |
+| <img src="./assets/colors/blue.svg" alt="Blue" width="96"> | Blue | `#1d4fd7` | `--es-blue` | Focus outline, blue glow, comics shadows |
+| <img src="./assets/colors/blue-dark.svg" alt="Dark blue" width="96"> | Dark blue | `#0e1839` | `--es-blue-dark` | Card backgrounds |
+| <img src="./assets/colors/navy.svg" alt="Midnight" width="96"> | Midnight | `#070b18` | `--es-navy` | Darkest background point |
+| <img src="./assets/colors/navy-2.svg" alt="Light midnight" width="96"> | Light midnight | `#101a36` | `--es-navy-2` | Lightest background point |
 
-## Installation & Usage
+To change them, see [customization](./docs/INSTALL.md#customization).
+
+## Preview
+
+Captured with ElegantSpider 1.1.0 on Jellyfin 12.4 (Modern layout) with ElegantFin v26.09.05 and the jf12 companion.
+
+| Desktop | Mobile |
+|:---:|:---:|
+| <div align="center"><img src="./assets/screenshots/comics-home-desktop.webp" alt="Home — desktop" width="600"><br><strong>Home, with the comics add-on</strong></div> | <div align="center"><img src="./assets/screenshots/comics-home-mobile.webp" alt="Home — mobile" width="175"></div> |
+
+<details>
+<summary><b>💻📱 Without the comics add-on (base theme)</b></summary>
+<br>
+
+| Desktop | Mobile |
+|:---:|:---:|
+| <div align="center"><img src="./assets/screenshots/home-desktop.webp" alt="Home — desktop" width="600"><br><strong>Home</strong></div> | <div align="center"><img src="./assets/screenshots/home-mobile.webp" alt="Home — mobile" width="175"></div> |
+| <div align="center"><img src="./assets/screenshots/movies-desktop.webp" alt="Movies library — desktop" width="600"><br><strong>Movies library</strong></div> |  |
+| <div align="center"><img src="./assets/screenshots/movie-desktop.webp" alt="Movie page — desktop" width="600"><br><strong>Movie page</strong></div> |  |
+
+</details>
+
+<details>
+<summary><b>💻📱 With the comics add-on</b></summary>
+<br>
+
+| Desktop | Mobile |
+|:---:|:---:|
+| <div align="center"><img src="./assets/screenshots/comics-home-desktop.webp" alt="Home — desktop" width="600"><br><strong>Home</strong></div> | <div align="center"><img src="./assets/screenshots/comics-home-mobile.webp" alt="Home — mobile" width="175"></div> |
+| <div align="center"><img src="./assets/screenshots/comics-movies-desktop.webp" alt="Movies library — desktop" width="600"><br><strong>Movies library</strong></div> |  |
+| <div align="center"><img src="./assets/screenshots/comics-movie-desktop.webp" alt="Movie page — desktop" width="600"><br><strong>Movie page</strong></div> |  |
+
+</details>
+
+## Installation & usage
 
 ### Option 1 — Server-wide
 
 1. Open **Dashboard → General → Branding**.
-2. Paste the following into the **Custom CSS** box:
+2. Paste this into the **Custom CSS** box:
 
 ```css
 /* ElegantFin */
 @import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css");
 
-/* ElegantFin Media Bar add-on */
+/* ElegantFin Media Bar add-on (only if you use the Media Bar plugin) */
 @import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/assets/add-ons/media-bar-plugin-support-latest-min.css");
 
-/* ElegantFin Jellyfin 12 companion */
+/* ElegantFin Jellyfin 12 companion (Jellyfin 12 only) */
 @import url("https://cdn.jsdelivr.net/gh/mihaif7/elegantfin-jf12@main/Theme/ElegantFin-jf12-modern-latest.css");
 
 /* ElegantSpider */
 @import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@main/Theme/ElegantSpider-latest.css");
+
+/* ElegantSpider comics add-on (optional) */
+@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@main/Theme/ElegantSpider-comics.css");
 ```
 
 3. Click **Save**, then hard-refresh the page (**Ctrl + F5**).
@@ -81,170 +126,40 @@ Paste the same code into **Settings → Display → Custom CSS**.
 
 ### Option 3 — Pinned version
 
-To lock a version that will never change, replace the last line with:
+To lock a version that will not change, replace the ElegantSpider lines with these (drop the add-on lines if you don't use it):
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.0.0/Theme/ElegantSpider-latest.css");
+/* ElegantSpider */
+@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.2.0/Theme/ElegantSpider-latest.css");
+
+/* Comics add-on (optional) */
+@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.2.0/Theme/ElegantSpider-comics.css");
 ```
 
 ### Option 4 — Without a URL import
 
-Paste the contents of [`ElegantSpider-latest.css`](Theme/ElegantSpider-latest.css) in place of the last `@import` line.
+Paste the contents of [`ElegantSpider-latest.css`](./Theme/ElegantSpider-latest.css) **below all the `@import` lines**, and remove its own `@import` line. The comics add-on needs its fonts: keep it as an `@import`, with the others.
 
-> **Important:** ElegantSpider must always be loaded **last**. If colors stay indigo, check the import order.
+> **Important:** ElegantSpider must be loaded **after** ElegantFin and the jf12 companion, and the comics add-on after ElegantSpider. If colors stay indigo, check the import order. Keep the theme on **Dark** in Settings → Display.
 
-## Tuning
+All variables, the comics add-on details and troubleshooting are in the [installation guide](./docs/INSTALL.md).
 
-Override any of these after the imports:
+## Documentation
 
-```css
-:root {
-    --es-red: hsl(354, 82%, 50%);
-    --es-blue: hsl(224, 76%, 48%);
-}
-```
+- [Installation guide](./docs/INSTALL.md) — all install options, comics add-on, variables, ElegantFin updates, troubleshooting, project structure
+- [Changelog](./CHANGELOG.md)
+- [Contributing](./CONTRIBUTING.md)
 
-| Variable | Default | What it does |
-|----------|---------|--------------|
-| `--es-red` | `hsl(354, 82%, 50%)` | Main accent color |
-| `--es-red-hover` | `hsl(354, 90%, 60%)` | Accent on hover |
-| `--es-red-dark` | `hsl(354, 75%, 32%)` | Submit buttons and scrollbars |
-| `--es-blue` | `hsl(224, 76%, 48%)` | Focus outline and blue glow |
-| `--es-blue-dark` | `hsl(226, 60%, 14%)` | Card backgrounds |
-| `--es-navy` | `#070b18` | Darkest background point |
-| `--es-navy-2` | `#101a36` | Lightest background point |
-| `--es-web` | SVG pattern | Web watermark; set to `none` to remove it |
+## Support the project
 
-All of ElegantFin's own options (app bar styles, card buttons, resume card size…) still work.
-
-## Comics add-on (optional)
-
-A second file gives Jellyfin the look of a comic book: **Bangers** titles and buttons, **Outfit** body font, red-bordered cards with a hard blue shadow, red-to-blue progress bars on the Continue Watching row, a red Play button and blue secondary buttons.
-
-Add this line **after** `ElegantSpider-latest.css`:
-
-```css
-@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@main/Theme/ElegantSpider-comics.css");
-```
-
-Fonts are served from `assets/fonts/` through relative paths, so nothing else to install. Both are SIL OFL 1.1 and include French accents.
-
-| Variable | Default | What it does |
-|----------|---------|--------------|
-| `--es-comic` | `"Bangers", "Impact", sans-serif` | Font for titles and buttons |
-| `--es-hard-shadow` | `3px 3px 0 var(--es-blue)` | Hard shadow on buttons |
-| `--es-hard-shadow-big` | `6px 6px 0 var(--es-blue)` | Hard shadow on hover |
-
-## Preview
-
-### 🖼️ Theme Showcase
-
-Captured on a real Jellyfin 12.4 server (Modern layout) with ElegantFin, the jf12 companion and ElegantSpider.
-
-<details>
-<summary><b>Base theme</b></summary>
-
-| Home | Movies library |
-|---|---|
-| <img src="assets/screenshots/home-desktop.webp" alt="Home" width="420"> | <img src="assets/screenshots/movies-desktop.webp" alt="Movies library" width="420"> |
-| **Movie page** | **Home on mobile** |
-| <img src="assets/screenshots/movie-desktop.webp" alt="Movie page" width="420"> | <img src="assets/screenshots/home-mobile.webp" alt="Home on mobile" width="200"> |
-
-</details>
-
-<details open>
-<summary><b>With the comics add-on</b></summary>
-
-| Home | Movies library |
-|---|---|
-| <img src="assets/screenshots/comics-home-desktop.webp" alt="Home" width="420"> | <img src="assets/screenshots/comics-movies-desktop.webp" alt="Movies library" width="420"> |
-| **Movie page** | **Home on mobile** |
-| <img src="assets/screenshots/comics-movie-desktop.webp" alt="Movie page" width="420"> | <img src="assets/screenshots/comics-home-mobile.webp" alt="Home on mobile" width="200"> |
-
-</details>
-
-## Notes
-
-- The `@main` URL always serves the latest version; jsDelivr and your browser can cache it for up to a week, so hard-refresh to update sooner.
-- Only the **Dark** theme is styled; Light mode falls back to ElegantFin's own colors.
-- Jellyfin Media Player (Qt 5) is not supported by ElegantFin, and therefore not by ElegantSpider.
-- The official Android TV app does not support custom CSS.
-
-## Staying in sync with ElegantFin
-
-ElegantSpider never copies ElegantFin's code: users import ElegantFin from its `@main` URL, so every upstream update reaches them automatically.
-
-The only risk is ElegantFin renaming a color variable. A GitHub Action takes care of it:
-
-| When | What it does |
-|------|--------------|
-| Every Monday | Downloads the latest ElegantFin and jf12 companion and checks that every variable ElegantSpider overrides still exists |
-| On failure | Opens an issue listing the missing variables |
-| After a push to `Theme/` | Runs the same check, then purges the jsDelivr cache so the new version is served right away |
-
-Run the check locally with `bash scripts/check-elegantfin.sh`.
-
-## Project Structure
-
-```text
-ElegantSpider/
-├── .github/
-│   └── workflows/
-│       └── elegantfin-watch.yml
-├── assets/
-│   ├── fonts/
-│   │   ├── bangers.woff2
-│   │   ├── outfit.woff2
-│   │   └── README.md
-│   ├── logo.png
-│   └── screenshots/
-│       ├── comics-home-desktop.webp
-│       ├── comics-home-mobile.webp
-│       ├── comics-movie-desktop.webp
-│       ├── comics-movies-desktop.webp
-│       ├── home-desktop.webp
-│       ├── home-mobile.webp
-│       ├── movie-desktop.webp
-│       └── movies-desktop.webp
-├── scripts/
-│   └── check-elegantfin.sh
-├── Theme/
-│   ├── ElegantSpider-comics.css
-│   └── ElegantSpider-latest.css
-├── elegantspider.yaml
-├── LICENSE
-└── README.md
-```
-
-## Support the Project
-
-If you enjoy **ElegantSpider**, consider starring the repository on GitHub, and give some love to **[ElegantFin](https://github.com/lscambo13/ElegantFin)** as well, since all the design work is theirs.
-
-## Changelog
-
-### Version 1.1.0 — 2026
-
-- Bigger web watermark, now with a second one in the bottom-left corner
-- Optional comics add-on (`ElegantSpider-comics.css`): Bangers and Outfit fonts, comic buttons, red-bordered cards with hard blue shadow, red-to-blue progress bars
-
-### Version 1.0.0 — 2026
-
-- Initial public release
-- Midnight-blue gradient background with red and blue glows
-- SVG web watermark
-- Red accent on buttons, tabs, checkboxes, and progress bars
-- Red hover glow on cards
-- Tinted header, drawer, borders, and tables
-- Transparent band under movie and show artwork (Jellyfin 12)
-- Matching scrollbars
-- Tuning variables (`--es-*`)
-- Weekly ElegantFin compatibility check (GitHub Action)
+If you enjoy ElegantSpider, consider starring the repository, and give some love to **[ElegantFin](https://github.com/lscambo13/ElegantFin)** as well: all the design work is theirs.
 
 ## Credits
 
 - **[ElegantFin](https://github.com/lscambo13/ElegantFin)** by [lscambo13](https://github.com/lscambo13): the base theme
 - **[ElegantFin for Jellyfin 12](https://github.com/mihaif7/elegantfin-jf12)** by [mihaif7](https://github.com/mihaif7): Modern layout support
-- **Bangers** by Vernon Adams and **Outfit** by the Outfit Project Authors: fonts of the comics add-on, SIL OFL 1.1
+- **Bangers** by the Bangers Project Authors and **Outfit** by the Outfit Project Authors: fonts of the comics add-on, [SIL OFL 1.1](./assets/fonts/README.md)
+- The **screenshots** show a demo library: [Blender Studio](https://studio.blender.org/films/) open movies (*Agent 327*, *Big Buck Bunny*, *Caminandes*, *Cosmos Laundromat*, *Elephants Dream*, *Sintel*, *Spring*, *Tears of Steel*), public-domain classics (*Charade*, *The General*, *His Girl Friday*, *The Kid*, *Metropolis*, *Night of the Living Dead*, *Nosferatu*, *Sherlock Jr.*) and *Pioneer One*. Posters and artwork belong to their respective authors
 
 ## Author
 
@@ -252,245 +167,8 @@ If you enjoy **ElegantSpider**, consider starring the repository on GitHub, and 
 |---------------------------------------|
 | [![StarKev](https://avatars.githubusercontent.com/u/122538129?s=80&v=4)](https://github.com/StarKev) |
 
-## Disclaimer
+## License
 
-ElegantSpider is a fan-made color theme. It is not affiliated with or endorsed by Marvel, Sony, Jellyfin, or the ElegantFin authors, and it contains no official logos or artwork. Released under [GPL-2.0](LICENSE), matching upstream.
+Released under the **GNU General Public License v2.0** (GPL-2.0), like ElegantFin. See [LICENSE](./LICENSE).
 
----
-
-# Français
-
-## Description
-
-**ElegantSpider** est un thème de couleurs rouge & bleu nuit pour **Jellyfin**, inspiré des couleurs de Spider-Man et conçu comme une couche au-dessus d'**[ElegantFin](https://github.com/lscambo13/ElegantFin)**.
-
-Ce n'est ni un fork ni un remplacement d'ElegantFin : il ne fait que redéfinir ses variables de couleur CSS. La mise en page, les animations et les correctifs viennent toujours d'ElegantFin, donc ses mises à jour continuent d'arriver automatiquement.
-
-Il fonctionne avec la disposition **Moderne** de Jellyfin 12 grâce à la feuille compagnon **[ElegantFin for Jellyfin 12](https://github.com/mihaif7/elegantfin-jf12)**.
-
-## Fonctionnalités
-
-| # | Fonctionnalité | Description |
-|---|----------------|-------------|
-| 1 | Fond bleu nuit | Dégradé bleu marine avec une lueur rouge (en haut à droite) et une lueur bleue (en bas à gauche) |
-| 2 | Toile en filigrane | Motif de toile discret dans le coin supérieur droit, dessiné en SVG pur |
-| 3 | Accent rouge | Boutons Lecture, cases à cocher, onglets actifs et surbrillances en rouge vif |
-| 4 | Barres de progression | Barres de reprise et barre de lecture du lecteur en rouge |
-| 5 | Lueur au survol | Contour et halo rouges au survol des affiches (desktop) |
-| 6 | Surfaces assorties | En-tête, menu latéral, menus, bordures et tableaux teintés bleu nuit |
-| 7 | Barres de défilement | Barres de défilement rouges assorties au thème |
-| 8 | Personnalisation facile | Trois variables de palette pour recolorer tout le thème |
-| 9 | Léger | ~100 lignes, aucune image à télécharger, aucun JavaScript |
-
-## Compatibilité
-
-| Composant | Versions prises en charge |
-|-----------|---------------------------|
-| Jellyfin | 12.0, dispositions Moderne et Legacy |
-| ElegantFin | v26.09.05 ou plus récent |
-| Clients | Navigateurs web, app Jellyfin Android, app webOS |
-| Mode du thème | `Sombre` (Paramètres → Affichage → Thème) |
-
-## Installation & utilisation
-
-### Option 1 — Pour tout le serveur
-
-1. Ouvrir **Tableau de bord → Général → Branding**.
-2. Coller le code suivant dans le champ **Code CSS personnalisé** :
-
-```css
-/* ElegantFin */
-@import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css");
-
-/* Module Media Bar d'ElegantFin */
-@import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/assets/add-ons/media-bar-plugin-support-latest-min.css");
-
-/* Compagnon ElegantFin pour Jellyfin 12 */
-@import url("https://cdn.jsdelivr.net/gh/mihaif7/elegantfin-jf12@main/Theme/ElegantFin-jf12-modern-latest.css");
-
-/* ElegantSpider */
-@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@main/Theme/ElegantSpider-latest.css");
-```
-
-3. Cliquer sur **Enregistrer**, puis forcer le rafraîchissement de la page (**Ctrl + F5**).
-
-### Option 2 — Pour votre compte uniquement
-
-Coller le même code dans **Paramètres → Affichage → CSS personnalisé**.
-
-### Option 3 — Version figée
-
-Pour bloquer une version qui ne changera jamais, remplacer la dernière ligne par :
-
-```css
-@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.0.0/Theme/ElegantSpider-latest.css");
-```
-
-### Option 4 — Sans import par URL
-
-Coller le contenu de [`ElegantSpider-latest.css`](Theme/ElegantSpider-latest.css) à la place de la dernière ligne `@import`.
-
-> **Important :** ElegantSpider doit toujours être chargé **en dernier**. Si les couleurs restent indigo, vérifiez l'ordre des imports.
-
-## Personnalisation
-
-Redéfinir ces variables après les imports :
-
-```css
-:root {
-    --es-red: hsl(354, 82%, 50%);
-    --es-blue: hsl(224, 76%, 48%);
-}
-```
-
-| Variable | Valeur par défaut | Rôle |
-|----------|-------------------|------|
-| `--es-red` | `hsl(354, 82%, 50%)` | Couleur d'accent principale |
-| `--es-red-hover` | `hsl(354, 90%, 60%)` | Accent au survol |
-| `--es-red-dark` | `hsl(354, 75%, 32%)` | Boutons de validation et barres de défilement |
-| `--es-blue` | `hsl(224, 76%, 48%)` | Contour de focus et lueur bleue |
-| `--es-blue-dark` | `hsl(226, 60%, 14%)` | Fond des cartes |
-| `--es-navy` | `#070b18` | Point le plus sombre du fond |
-| `--es-navy-2` | `#101a36` | Point le plus clair du fond |
-| `--es-web` | Motif SVG | Toile en filigrane ; mettre `none` pour la retirer |
-
-Toutes les options d'ElegantFin (styles de barre d'en-tête, boutons des cartes, taille des cartes de reprise…) restent utilisables.
-
-## Extension BD (optionnelle)
-
-Un second fichier donne à Jellyfin un look de comics : titres et boutons en **Bangers**, police **Outfit** pour le texte, cartes à bordure rouge avec ombre bleue dure, barres de progression rouge vers bleu sur la ligne « Continuer à regarder », bouton Lecture rouge et boutons secondaires bleus.
-
-Ajouter cette ligne **après** `ElegantSpider-latest.css` :
-
-```css
-@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@main/Theme/ElegantSpider-comics.css");
-```
-
-Les polices sont servies depuis `assets/fonts/` par chemins relatifs, rien d'autre à installer. Les deux sont sous licence SIL OFL 1.1 et gèrent les accents français.
-
-| Variable | Valeur par défaut | Rôle |
-|----------|-------------------|------|
-| `--es-comic` | `"Bangers", "Impact", sans-serif` | Police des titres et boutons |
-| `--es-hard-shadow` | `3px 3px 0 var(--es-blue)` | Ombre dure des boutons |
-| `--es-hard-shadow-big` | `6px 6px 0 var(--es-blue)` | Ombre dure au survol |
-
-## Aperçu
-
-### 🖼️ Aperçu du thème
-
-Captures faites sur un vrai serveur Jellyfin 12.4 (affichage Moderne) avec ElegantFin, le compagnon jf12 et ElegantSpider.
-
-<details>
-<summary><b>Thème de base</b></summary>
-
-| Accueil | Bibliothèque Films |
-|---|---|
-| <img src="assets/screenshots/home-desktop.webp" alt="Accueil" width="420"> | <img src="assets/screenshots/movies-desktop.webp" alt="Bibliothèque Films" width="420"> |
-| **Fiche d'un film** | **Accueil sur mobile** |
-| <img src="assets/screenshots/movie-desktop.webp" alt="Fiche d'un film" width="420"> | <img src="assets/screenshots/home-mobile.webp" alt="Accueil sur mobile" width="200"> |
-
-</details>
-
-<details open>
-<summary><b>Avec l'extension BD</b></summary>
-
-| Accueil | Bibliothèque Films |
-|---|---|
-| <img src="assets/screenshots/comics-home-desktop.webp" alt="Accueil" width="420"> | <img src="assets/screenshots/comics-movies-desktop.webp" alt="Bibliothèque Films" width="420"> |
-| **Fiche d'un film** | **Accueil sur mobile** |
-| <img src="assets/screenshots/comics-movie-desktop.webp" alt="Fiche d'un film" width="420"> | <img src="assets/screenshots/comics-home-mobile.webp" alt="Accueil sur mobile" width="200"> |
-
-</details>
-
-## Notes
-
-- L'URL `@main` sert toujours la dernière version ; jsDelivr et le navigateur peuvent la garder en cache jusqu'à une semaine, d'où l'intérêt du rafraîchissement forcé.
-- Seul le thème **Sombre** est stylisé ; le mode Clair revient aux couleurs d'ElegantFin.
-- Jellyfin Media Player (Qt 5) n'est pas pris en charge par ElegantFin, donc pas non plus par ElegantSpider.
-- L'application officielle Android TV ne prend pas en charge le CSS personnalisé.
-
-## Suivre les mises à jour d'ElegantFin
-
-ElegantSpider ne copie jamais le code d'ElegantFin : il est importé depuis son URL `@main`, donc chaque mise à jour arrive automatiquement chez les utilisateurs.
-
-Le seul risque est qu'ElegantFin renomme une variable de couleur. Une GitHub Action s'en charge :
-
-| Quand | Ce qu'elle fait |
-|------|--------------|
-| Chaque lundi | Télécharge la dernière version d'ElegantFin et du compagnon jf12, et vérifie que chaque variable redéfinie par ElegantSpider existe toujours |
-| En cas d'échec | Ouvre une issue avec la liste des variables introuvables |
-| Après un push dans `Theme/` | Lance la même vérification, puis vide le cache jsDelivr pour servir la nouvelle version immédiatement |
-
-Pour lancer la vérification en local : `bash scripts/check-elegantfin.sh`.
-
-## Structure du projet
-
-```text
-ElegantSpider/
-├── .github/
-│   └── workflows/
-│       └── elegantfin-watch.yml
-├── assets/
-│   ├── fonts/
-│   │   ├── bangers.woff2
-│   │   ├── outfit.woff2
-│   │   └── README.md
-│   ├── logo.png
-│   └── screenshots/
-│       ├── comics-home-desktop.webp
-│       ├── comics-home-mobile.webp
-│       ├── comics-movie-desktop.webp
-│       ├── comics-movies-desktop.webp
-│       ├── home-desktop.webp
-│       ├── home-mobile.webp
-│       ├── movie-desktop.webp
-│       └── movies-desktop.webp
-├── scripts/
-│   └── check-elegantfin.sh
-├── Theme/
-│   ├── ElegantSpider-comics.css
-│   └── ElegantSpider-latest.css
-├── elegantspider.yaml
-├── LICENSE
-└── README.md
-```
-
-## Soutenir le projet
-
-Si vous appréciez **ElegantSpider**, pensez à mettre une étoile au dépôt GitHub, et à soutenir aussi **[ElegantFin](https://github.com/lscambo13/ElegantFin)**, puisque tout le travail de design vient de lui.
-
-## Changelog
-
-### Version 1.1.0 — 2026
-
-- Toile en filigrane agrandie, avec une seconde en bas à gauche
-- Extension BD optionnelle (`ElegantSpider-comics.css`) : polices Bangers et Outfit, boutons BD, cartes à bordure rouge et ombre bleue dure, barres de progression rouge vers bleu
-
-### Version 1.0.0 — 2026
-
-- Première version publique
-- Fond dégradé bleu nuit avec lueurs rouge et bleue
-- Toile en filigrane en SVG
-- Accent rouge sur les boutons, onglets, cases à cocher et barres de progression
-- Lueur rouge au survol des cartes
-- En-tête, menu latéral, bordures et tableaux teintés
-- Bande transparente sous l'image des films et séries (Jellyfin 12)
-- Barres de défilement assorties
-- Variables de personnalisation (`--es-*`)
-- Vérification hebdomadaire de compatibilité avec ElegantFin (GitHub Action)
-
-## Crédits
-
-- **[ElegantFin](https://github.com/lscambo13/ElegantFin)** par [lscambo13](https://github.com/lscambo13) : le thème de base
-- **[ElegantFin for Jellyfin 12](https://github.com/mihaif7/elegantfin-jf12)** par [mihaif7](https://github.com/mihaif7) : la prise en charge de la disposition Moderne
-- **Bangers** de Vernon Adams et **Outfit** des auteurs du projet Outfit : polices de l'extension BD, SIL OFL 1.1
-
-## Auteur
-
-| [StarKev](https://github.com/StarKev) |
-|---------------------------------------|
-| [![StarKev](https://avatars.githubusercontent.com/u/122538129?s=80&v=4)](https://github.com/StarKev) |
-
-## Avertissement
-
-ElegantSpider est un thème de couleurs créé par un fan. Il n'est ni affilié ni approuvé par Marvel, Sony, Jellyfin ou les auteurs d'ElegantFin, et ne contient aucun logo ni visuel officiel. Distribué sous licence [GPL-2.0](LICENSE), comme le projet d'origine.
+ElegantSpider is a fan-made color theme. It is not affiliated with or endorsed by Marvel, Sony, Disney, Jellyfin or the ElegantFin authors.

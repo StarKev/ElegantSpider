@@ -17,41 +17,44 @@ permissions:
 
 # ======================== JOBS ========================
 jobs:
-  # --------------------- Vérifie que les variables d'ElegantFin existent toujours ---------------------
+  # --------------------- Vérifie que les variables et classes d'ElegantFin existent toujours ---------------------
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - name: Vérifier les variables
+      - name: Vérifier les variables et les classes
         id: check
         run: bash scripts/check-elegantfin.sh
 
       - name: Ouvrir une issue en cas d'incompatibilité
-        if: failure() && steps.check.outcome == 'failure'
+        if: failure() && hashFiles('missing-variables.txt') != '' # pas d'issue si seul le téléchargement a échoué
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VERSION: ${{ steps.check.outputs.version }}
         run: |
-          title="ElegantFin a changé : variables introuvables ($VERSION)"
+          title="ElegantFin a changé : éléments introuvables ($VERSION)"
           # Pas de doublon si une issue est déjà ouverte pour cette version
           if gh issue list --state open --search "$title in:title" --json number --jq 'length' | grep -q '^0$'; then
             {
-              echo "Le contrôle hebdomadaire a détecté des variables qu'ElegantSpider redéfinit mais qui n'existent plus dans **$VERSION** :"
+              echo "Le contrôle a détecté des variables ou des classes qu'ElegantSpider utilise mais qui n'existent plus dans **$VERSION** :"
               echo
               sed 's/^/- `/; s/$/`/' missing-variables.txt
               echo
-              echo "Chercher leur nouveau nom dans le CSS d'ElegantFin et mettre à jour \`Theme/ElegantSpider-latest.css\`."
+              echo "Chercher leur nouveau nom dans le CSS d'ElegantFin et mettre à jour les fichiers de \`Theme/\`."
             } > body.md
             gh issue create --title "$title" --body-file body.md
           fi
 
   # --------------------- Vide le cache jsDelivr après une modification du thème ---------------------
   purge:
-    if: github.event_name == 'push'
+    if: ${{ !cancelled() && github.event_name == 'push' }} # purge même si la vérification échoue : un correctif doit être servi
     needs: check
     runs-on: ubuntu-latest
     steps:
       - name: Purger jsDelivr
-        run: curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/Theme/ElegantSpider-latest.css"
+        run: |
+          for file in ElegantSpider-latest.css ElegantSpider-comics.css; do
+            curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/Theme/$file"
+          done
 # =================================================

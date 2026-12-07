@@ -1,0 +1,60 @@
+# Changelog
+
+## v1.2.0
+
+**English** · [Français](#v120--français)
+
+### Theme
+- Fixed: "Skip intro" turned white on white when hovered or pressed
+- Fixed: doubled outline on hovered cards (ElegantFin already draws one)
+- Login box and backdrop veil recolored in midnight blue
+- Web watermarks kept over backdrop images and on plain-background pages, and smaller on narrow screens
+- Blue glow now follows `--es-blue-rgb`
+
+### Comics add-on
+- Fixed: white outline missing on the active tab and on submit buttons
+- Fixed: section title size ignored; show and episode titles not in Bangers
+- Fixed: mini play button hover; red-to-blue gradient now also on mobile
+- Fixed: Media Bar play icon could turn into text; square cards missed the focus shadow
+- "Skip intro" button and login title in comic style
+
+### Project
+- Separate English and French READMEs, installation guide, contributing guide, color swatches
+- Font licenses and copyright notices
+- ElegantFin check: reads from GitHub with retries, no false alert on a failed download, also watches CSS classes
+- jsDelivr cache purged for the add-on too; `actions/checkout@v7`
+- awesome-jellyfin entry: `versions`, blue color setting
+- Removed `Theme/ElegantSpider-v1.0.0.css`: pin a version with a tag instead. If you import it through `@main`, use `@v1.0.0/Theme/ElegantSpider-latest.css` (same content)
+
+### v1.2.0 — Français
+
+**Thème**
+- Corrigé : « Passer l'intro » devenait blanc sur blanc au survol et à l'appui
+- Corrigé : contour doublé au survol des cartes (ElegantFin en dessine déjà un)
+- Cadre de connexion et voile de l'image de fond recolorés en bleu nuit
+- Toiles conservées par-dessus les images de fond et sur les pages à fond uni, réduites sur les écrans étroits
+- La lueur bleue suit `--es-blue-rgb`
+
+**Extension BD**
+- Corrigé : contour blanc absent sur l'onglet actif et les boutons de validation
+- Corrigé : taille des titres de sections ignorée ; titres de séries et d'épisodes pas en Bangers
+- Corrigé : survol du mini bouton lecture ; dégradé rouge vers bleu aussi sur mobile
+- Corrigé : l'icône lecture de Media Bar pouvait s'afficher en texte ; ombre de sélection manquante sur les cartes carrées
+- Bouton « Passer l'intro » et titre de connexion en style BD
+
+**Projet**
+- README anglais et français séparés, guide d'installation, guide de contribution, pastilles de couleur
+- Licences et mentions de copyright des polices
+- Contrôle ElegantFin : lecture sur GitHub avec nouvelles tentatives, pas de fausse alerte si le téléchargement échoue, classes CSS surveillées
+- Cache jsDelivr vidé aussi pour l'extension ; `actions/checkout@v7`
+- Fiche awesome-jellyfin : `versions`, réglage de la couleur bleue
+- Suppression de `Theme/ElegantSpider-v1.0.0.css` : figez une version avec un tag. Si vous l'importez via `@main`, utilisez `@v1.0.0/Theme/ElegantSpider-latest.css` (même contenu)
+
+## v1.1.0
+
+- Bigger web watermark and a second one in the bottom-left corner / Toile agrandie et seconde toile en bas à gauche
+- Optional comics add-on `ElegantSpider-comics.css` / Extension BD optionnelle
+
+## v1.0.0
+
+- First public release / Première version publique
