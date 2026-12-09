@@ -8,6 +8,7 @@
 - Fixed: "Skip intro" turned white on white when hovered or pressed
 - Fixed: "Start now" button of the next-episode popup did not react to hover
 - Fixed: doubled outline on hovered cards (ElegantFin already draws one)
+- Red glow on hovered cards is now offset like the comics shadows and only shown on hover: it no longer stays on a clicked or focused card (login avatar)
 - Login box and backdrop veil recolored in midnight blue
 - Web watermarks kept over backdrop images and on plain-background pages, and smaller on narrow screens
 - Blue glow now follows `--es-blue-rgb`
@@ -36,6 +37,7 @@
 - Corrigé : « Passer l'intro » devenait blanc sur blanc au survol et à l'appui
 - Corrigé : le bouton « Commencer maintenant » de l'épisode suivant ne réagissait pas au survol
 - Corrigé : contour doublé au survol des cartes (ElegantFin en dessine déjà un)
+- Lueur rouge des cartes décalée en diagonale comme les ombres de l'extension BD et visible seulement au survol : elle ne reste plus sur une carte cliquée ou sélectionnée (avatar de connexion)
 - Cadre de connexion et voile de l'image de fond recolorés en bleu nuit
 - Toiles conservées par-dessus les images de fond et sur les pages à fond uni, réduites sur les écrans étroits
 - La lueur bleue suit `--es-blue-rgb`
