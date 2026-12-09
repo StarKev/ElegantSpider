@@ -140,7 +140,7 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
 /* Au survol seulement : après un clic ou à l'ouverture d'une page, la carte garde le focus et la lueur resterait affichée */
 @media (hover: hover) {
     .card:hover .cardBox .cardScalable {
-        box-shadow: 5px 5px 16px rgb(var(--es-red-rgb) / 0.6);
+        box-shadow: 4px 4px 6px rgb(var(--es-red-rgb) / 0.75); /* courte : un parent rogne ce qui dépasse de quelques pixels */
     }
 }
 
