@@ -15,6 +15,7 @@ UPSTREAM_CLASSES=(
     cardScalable visualCardBox card-hoverable itemProgressBarForeground cardOverlayFab-primary cardOverlayButton-br
     detailButton btnPlay button-submit raised MuiAppBar-root MuiButton-colorPrimary
     button-container play-button detail-button favorite-button
+    upNextContainer btnStartNow cardText-first overflowBackdropCard squareCard
 )
 THEME_FILE="${1:-Theme/ElegantSpider-latest.css}"
 shift || true

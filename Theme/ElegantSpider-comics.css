@@ -25,7 +25,6 @@
 /* ======================== VARIABLES ======================== */
 :root {
     font-family: "Outfit", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-    --es-blue-rgb: 29 79 215; /* même bleu que --es-blue, en canaux R G B */
     --es-comic: "Bangers", "Impact", "Arial Black", sans-serif;
     --es-hard-shadow: 3px 3px 0 var(--es-blue);
     --es-hard-shadow-big: 6px 6px 0 var(--es-blue);
@@ -130,7 +129,7 @@ textarea,
 
 /* --------------------- Boutons secondaires (Programmes, Guide...) : bleu translucide --------------------- */
 .raised.emby-button:not(.button-submit) {
-    background-color: rgb(var(--es-blue-rgb) / 0.35);
+    background-color: rgb(var(--es-blue-rgb, 29 79 215) / 0.35);
     border: 1.5px solid rgb(255 255 255 / 0.25);
     color: #fff;
 }
@@ -240,7 +239,7 @@ textarea,
 
 .button-container .detail-button,
 .button-container .favorite-button {
-    background: rgb(var(--es-blue-rgb) / 0.35) !important;
+    background: rgb(var(--es-blue-rgb, 29 79 215) / 0.35) !important;
     border: 2px solid rgb(255 255 255 / 0.25) !important;
     color: #fff;
 }
@@ -261,7 +260,7 @@ textarea,
 
 /* --------------------- Boutons ronds secondaires (revoir, favori...) --------------------- */
 .detailButton:not(.btnPlay) {
-    background: rgb(var(--es-blue-rgb) / 0.35);
+    background: rgb(var(--es-blue-rgb, 29 79 215) / 0.35);
     border: 2px solid rgb(255 255 255 / 0.25);
 }
 /* ================================================= */
@@ -271,7 +270,7 @@ textarea,
 /* --------------------- Cartes : bord rouge, ombre bleue décalée (ElegantFin impose ses bordures en !important) --------------------- */
 .card .cardBox:not(.visualCardBox) .cardScalable {
     border: 2px solid transparent !important;
-    box-shadow: 4px 4px 0 rgb(var(--es-blue-rgb) / 0.75);
+    box-shadow: 4px 4px 0 rgb(var(--es-blue-rgb, 29 79 215) / 0.75);
     transition: transform 125ms, translate 0.2s, box-shadow 0.2s;
 }
 
@@ -296,7 +295,7 @@ textarea,
 .squareCard .cardBox:not(.visualCardBox) .cardScalable,
 .overflowSquareCard .cardBox:not(.visualCardBox) .cardScalable {
     border-color: transparent !important;
-    box-shadow: 3px 3px 0 rgb(var(--es-blue-rgb) / 0.75);
+    box-shadow: 3px 3px 0 rgb(var(--es-blue-rgb, 29 79 215) / 0.75);
 }
 
 @media (hover: hover) {
