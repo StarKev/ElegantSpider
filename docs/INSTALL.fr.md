@@ -69,6 +69,8 @@ Collez le contenu de [`ElegantSpider-latest.css`](../Theme/ElegantSpider-latest.
 - ombre bleue franche sur les cartes, barres de progression et mini boutons lecture du rouge au bleu
 - bouton « Passer l'intro », titre de connexion et boutons Media Bar dans le même style
 
+> **Titre de connexion :** ElegantFin l'écrit toujours en anglais. Pour le changer, ajoutez `:root { --loginPageText: "Votre texte"; }` après tous les `@import`.
+
 Les polices sont servies depuis `assets/fonts/` par des chemins relatifs : rien d'autre à installer. Les deux sont sous licence SIL OFL 1.1.
 
 ## Personnalisation

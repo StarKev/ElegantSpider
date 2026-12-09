@@ -170,14 +170,6 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     background: var(--es-red) !important;
 }
 
-/* --------------------- Titre de connexion dans la langue de Jellyfin (ElegantFin l'écrit en anglais) --------------------- */
-/* :where garde une priorité faible : un --loginPageText défini dans votre CSS personnalisé reste prioritaire */
-:root:where(:lang(fr)) { --loginPageText: "Connectez-vous"; }
-:root:where(:lang(de)) { --loginPageText: "Bitte anmelden"; }
-:root:where(:lang(es)) { --loginPageText: "Inicia sesión"; }
-:root:where(:lang(it)) { --loginPageText: "Accedi"; }
-:root:where(:lang(pt)) { --loginPageText: "Inicie sessão"; }
-
 /* --------------------- Barres de défilement assorties --------------------- */
 ::-webkit-scrollbar-thumb {
     background: var(--es-red-dark);

@@ -69,6 +69,8 @@ Paste the contents of [`ElegantSpider-latest.css`](../Theme/ElegantSpider-latest
 - hard blue shadow on cards, red-to-blue progress bars and mini play buttons
 - “Skip intro” button, login title and Media Bar buttons in the same style
 
+> **Login title:** ElegantFin always writes it in English. To change it, add `:root { --loginPageText: "Your text"; }` after all the `@import` lines.
+
 Fonts are served from `assets/fonts/` through relative paths: nothing else to install. Both are under the SIL OFL 1.1.
 
 ## Customization

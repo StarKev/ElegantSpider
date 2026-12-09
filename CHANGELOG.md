@@ -9,7 +9,6 @@
 - Fixed: "Start now" button of the next-episode popup did not react to hover
 - Fixed: doubled outline on hovered cards (ElegantFin already draws one)
 - Login box and backdrop veil recolored in midnight blue
-- Login title follows the Jellyfin language (French, German, Spanish, Italian, Portuguese; English otherwise)
 - Web watermarks kept over backdrop images and on plain-background pages, and smaller on narrow screens
 - Blue glow now follows `--es-blue-rgb`
 
@@ -38,7 +37,6 @@
 - Corrigé : le bouton « Commencer maintenant » de l'épisode suivant ne réagissait pas au survol
 - Corrigé : contour doublé au survol des cartes (ElegantFin en dessine déjà un)
 - Cadre de connexion et voile de l'image de fond recolorés en bleu nuit
-- Le titre de connexion suit la langue de Jellyfin (français, allemand, espagnol, italien, portugais ; anglais sinon)
 - Toiles conservées par-dessus les images de fond et sur les pages à fond uni, réduites sur les écrans étroits
 - La lueur bleue suit `--es-blue-rgb`
 
