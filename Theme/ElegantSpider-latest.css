@@ -136,11 +136,11 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
 
 
 /* ======================== EFFETS ======================== */
-/* --------------------- Lueur rouge au survol des cartes (desktop) : décalée en diagonale comme les ombres de l'extension BD --------------------- */
+/* --------------------- Lueur rouge au survol des cartes (desktop) : courte, avec un léger décalage vers le bas --------------------- */
 /* Au survol seulement : après un clic ou à l'ouverture d'une page, la carte garde le focus et la lueur resterait affichée */
 @media (hover: hover) {
     .card:hover .cardBox .cardScalable {
-        box-shadow: 4px 4px 6px rgb(var(--es-red-rgb) / 0.75); /* courte : un parent rogne ce qui dépasse de quelques pixels */
+        box-shadow: 0 3px 8px 1px rgb(var(--es-red-rgb) / 0.7); /* courte et symétrique : suit l'arrondi des quatre coins */
     }
 }
 
