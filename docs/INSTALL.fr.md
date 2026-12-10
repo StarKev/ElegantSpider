@@ -6,7 +6,7 @@
 
 | Composant | Versions prises en charge |
 |---|---|
-| Jellyfin | 12.0 (affichages Moderne et Legacy) |
+| Jellyfin | 10.11, 12.0 (affichages Moderne et Legacy) |
 | ElegantFin | v26.09.05 ou plus récent |
 | Clients | Navigateurs web, application Android Jellyfin, application webOS |
 | Mode du thème | `Sombre` (Paramètres → Affichage → Thème) |

@@ -9,6 +9,7 @@ author_url: https://github.com/StarKev
 repo: https://github.com/StarKev/ElegantSpider
 description: A red and midnight-blue colour layer for ElegantFin, with two subtle web watermarks.
 versions:
+  - "10.11"
   - "12"
 note: Built on ElegantFin. The Jellyfin 12 variants add the elegantfin-jf12 companion for the Modern layout; pick "+ Media Bar" if you use that plugin. An optional comics add-on (ElegantSpider-comics.css) adds comic-book titles, buttons and card shadows.
 screenshots:
@@ -36,9 +37,9 @@ variants:
       @import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/assets/add-ons/media-bar-plugin-support-latest-min.css");
       @import url("https://cdn.jsdelivr.net/gh/mihaif7/elegantfin-jf12@main/Theme/ElegantFin-jf12-modern-latest.css");
       @import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@main/Theme/ElegantSpider-latest.css");
-  # --------------------- Affichage Legacy ---------------------
+  # --------------------- Jellyfin 10.11 ou affichage Legacy ---------------------
   - id: legacy
-    name: Jellyfin 12 Legacy layout
+    name: Jellyfin 10.11 / Legacy layout
     css: |-
       @import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css");
       @import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@main/Theme/ElegantSpider-latest.css");

@@ -6,7 +6,7 @@
 
 | Component | Supported versions |
 |---|---|
-| Jellyfin | 12.0 (Modern and Legacy layouts) |
+| Jellyfin | 10.11, 12.0 (Modern and Legacy layouts) |
 | ElegantFin | v26.09.05 or later |
 | Clients | Web browsers, Jellyfin Android app, webOS app |
 | Theme mode | `Dark` (Settings → Display → Theme) |

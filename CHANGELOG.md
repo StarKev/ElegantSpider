@@ -28,7 +28,8 @@
 - Font licenses and copyright notices
 - ElegantFin check: reads from GitHub with retries, no false alert on a failed download, also watches CSS classes
 - jsDelivr cache purged for the add-on too; `actions/checkout@v7`
-- awesome-jellyfin entry: `versions`, blue color setting
+- awesome-jellyfin entry: `versions` (10.11 and 12), blue color setting
+- Tested on Jellyfin 10.11.11 (without the jf12 companion) and 12.4
 - Removed `Theme/ElegantSpider-v1.0.0.css`: pin a version with a tag instead. If you import it through `@main`, use `@v1.0.0/Theme/ElegantSpider-latest.css` (same content)
 
 ### v1.2.0 — Français
@@ -57,7 +58,8 @@
 - Licences et mentions de copyright des polices
 - Contrôle ElegantFin : lecture sur GitHub avec nouvelles tentatives, pas de fausse alerte si le téléchargement échoue, classes CSS surveillées
 - Cache jsDelivr vidé aussi pour l'extension ; `actions/checkout@v7`
-- Fiche awesome-jellyfin : `versions`, réglage de la couleur bleue
+- Fiche awesome-jellyfin : `versions` (10.11 et 12), réglage de la couleur bleue
+- Testé sur Jellyfin 10.11.11 (sans le compagnon jf12) et 12.4
 - Suppression de `Theme/ElegantSpider-v1.0.0.css` : figez une version avec un tag. Si vous l'importez via `@main`, utilisez `@v1.0.0/Theme/ElegantSpider-latest.css` (même contenu)
 
 ## v1.1.0
