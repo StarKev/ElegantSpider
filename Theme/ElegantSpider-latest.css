@@ -170,6 +170,19 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     background: var(--es-red) !important;
 }
 
+/* --------------------- Page de connexion : survol des boutons (ElegantFin n'en prévoit aucun) --------------------- */
+/* :where() annule le poids de l'id : les règles de l'extension BD, plus précises, restent prioritaires */
+@media (hover: hover) {
+    :where(#loginPage) .raised:not(.button-submit):hover {
+        background: rgb(var(--es-blue-rgb) / 0.3);
+        border-color: rgb(var(--es-blue-rgb) / 0.6);
+    }
+
+    :where(#loginPage) .button-submit:hover {
+        background: var(--es-red) !important; /* ElegantFin fige le fond en !important */
+    }
+}
+
 /* --------------------- Barres de défilement assorties --------------------- */
 ::-webkit-scrollbar-thumb {
     background: var(--es-red-dark);

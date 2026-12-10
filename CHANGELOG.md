@@ -7,6 +7,7 @@
 ### Theme
 - Fixed: "Skip intro" turned white on white when hovered or pressed
 - Fixed: "Start now" button of the next-episode popup did not react to hover
+- Login page buttons now react to hover
 - Fixed: doubled outline on hovered cards (ElegantFin already draws one)
 - Red glow on hovered cards is now short, rounded on all four corners and only shown on hover: it no longer stays on a clicked or focused card (login avatar)
 - Login box and backdrop veil recolored in midnight blue
@@ -37,6 +38,7 @@
 **Thème**
 - Corrigé : « Passer l'intro » devenait blanc sur blanc au survol et à l'appui
 - Corrigé : le bouton « Commencer maintenant » de l'épisode suivant ne réagissait pas au survol
+- Les boutons de la page de connexion réagissent au survol
 - Corrigé : contour doublé au survol des cartes (ElegantFin en dessine déjà un)
 - Lueur rouge des cartes courte, arrondie sur les quatre coins et visible seulement au survol : elle ne reste plus sur une carte cliquée ou sélectionnée (avatar de connexion)
 - Cadre de connexion et voile de l'image de fond recolorés en bleu nuit
