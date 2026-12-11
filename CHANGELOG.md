@@ -27,6 +27,7 @@
 ### Project
 - Separate English and French READMEs, installation guide, contributing guide, color swatches
 - Font licenses and copyright notices
+- New screenshots (1.2.0) and updated film credits
 - ElegantFin check: reads from GitHub with retries, no false alert on a failed download, also watches CSS classes
 - jsDelivr cache purged for the add-on too; `actions/checkout@v7`
 - awesome-jellyfin entry: `versions` (10.11 and 12), blue color setting
@@ -58,6 +59,7 @@
 **Projet**
 - README anglais et français séparés, guide d'installation, guide de contribution, pastilles de couleur
 - Licences et mentions de copyright des polices
+- Nouvelles captures (1.2.0) et crédits des films mis à jour
 - Contrôle ElegantFin : lecture sur GitHub avec nouvelles tentatives, pas de fausse alerte si le téléchargement échoue, classes CSS surveillées
 - Cache jsDelivr vidé aussi pour l'extension ; `actions/checkout@v7`
 - Fiche awesome-jellyfin : `versions` (10.11 et 12), réglage de la couleur bleue

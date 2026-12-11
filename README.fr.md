@@ -11,7 +11,7 @@
 [English](./README.md) · **Français**
 
 [![Version](https://img.shields.io/badge/version-1.2.0-E8172C.svg)](https://github.com/StarKev/ElegantSpider/releases)
-[![Jellyfin](https://img.shields.io/badge/Jellyfin-12-00A4DC.svg)](https://jellyfin.org/)
+[![Jellyfin](https://img.shields.io/badge/Jellyfin-10.11%20%7C%2012-00A4DC.svg)](https://jellyfin.org/)
 [![ElegantFin](https://img.shields.io/badge/ElegantFin-v26.09.05%2B-1D4FD7.svg)](https://github.com/lscambo13/ElegantFin)
 [![jsDelivr](https://img.shields.io/jsdelivr/gh/hm/StarKev/ElegantSpider?label=jsDelivr%20hits&color=E8172C)](https://www.jsdelivr.com/package/gh/StarKev/ElegantSpider)
 [![Licence](https://img.shields.io/badge/licence-GPL--2.0-lightgrey.svg)](./LICENSE)
@@ -64,7 +64,7 @@ Pour les changer, voyez la [personnalisation](./docs/INSTALL.fr.md#personnalisat
 
 ## Aperçu
 
-Capturé avec ElegantSpider 1.1.0 sur Jellyfin 12.4 (affichage Moderne), avec ElegantFin v26.09.05 et le compagnon jf12.
+Capturé avec ElegantSpider 1.2.0 dans l'[aperçu des thèmes d'awesome-jellyfin](https://awesome-jellyfin.github.io/themes/) (Jellyfin 12.4, affichage Moderne), avec ElegantFin v26.09.05 et le compagnon jf12.
 
 | Ordinateur | Mobile |
 |:---:|:---:|
@@ -76,9 +76,12 @@ Capturé avec ElegantSpider 1.1.0 sur Jellyfin 12.4 (affichage Moderne), avec El
 
 | Ordinateur | Mobile |
 |:---:|:---:|
+| <div align="center"><img src="./assets/screenshots/login-desktop.webp" alt="Page de connexion — ordinateur" width="600"><br><strong>Page de connexion</strong></div> | <div align="center"><img src="./assets/screenshots/login-mobile.webp" alt="Page de connexion — mobile" width="175"></div> |
 | <div align="center"><img src="./assets/screenshots/home-desktop.webp" alt="Accueil — ordinateur" width="600"><br><strong>Accueil</strong></div> | <div align="center"><img src="./assets/screenshots/home-mobile.webp" alt="Accueil — mobile" width="175"></div> |
-| <div align="center"><img src="./assets/screenshots/movies-desktop.webp" alt="Bibliothèque de films — ordinateur" width="600"><br><strong>Bibliothèque de films</strong></div> |  |
-| <div align="center"><img src="./assets/screenshots/movie-desktop.webp" alt="Fiche d'un film — ordinateur" width="600"><br><strong>Fiche d'un film</strong></div> |  |
+| <div align="center"><img src="./assets/screenshots/movies-desktop.webp" alt="Bibliothèque de films — ordinateur" width="600"><br><strong>Bibliothèque de films</strong></div> | <div align="center"><img src="./assets/screenshots/movies-mobile.webp" alt="Bibliothèque de films — mobile" width="175"></div> |
+| <div align="center"><img src="./assets/screenshots/movie-desktop.webp" alt="Fiche d'un film — ordinateur" width="600"><br><strong>Fiche d'un film</strong></div> | <div align="center"><img src="./assets/screenshots/movie-mobile.webp" alt="Fiche d'un film — mobile" width="175"></div> |
+| <div align="center"><img src="./assets/screenshots/series-desktop.webp" alt="Fiche d'une série — ordinateur" width="600"><br><strong>Fiche d'une série</strong></div> | <div align="center"><img src="./assets/screenshots/series-mobile.webp" alt="Fiche d'une série — mobile" width="175"></div> |
+| <div align="center"><img src="./assets/screenshots/guide-desktop.webp" alt="Guide TV — ordinateur" width="600"><br><strong>Guide TV</strong></div> | <div align="center"><img src="./assets/screenshots/guide-mobile.webp" alt="Guide TV — mobile" width="175"></div> |
 
 </details>
 
@@ -88,9 +91,12 @@ Capturé avec ElegantSpider 1.1.0 sur Jellyfin 12.4 (affichage Moderne), avec El
 
 | Ordinateur | Mobile |
 |:---:|:---:|
+| <div align="center"><img src="./assets/screenshots/comics-login-desktop.webp" alt="Page de connexion — ordinateur" width="600"><br><strong>Page de connexion</strong></div> | <div align="center"><img src="./assets/screenshots/comics-login-mobile.webp" alt="Page de connexion — mobile" width="175"></div> |
 | <div align="center"><img src="./assets/screenshots/comics-home-desktop.webp" alt="Accueil — ordinateur" width="600"><br><strong>Accueil</strong></div> | <div align="center"><img src="./assets/screenshots/comics-home-mobile.webp" alt="Accueil — mobile" width="175"></div> |
-| <div align="center"><img src="./assets/screenshots/comics-movies-desktop.webp" alt="Bibliothèque de films — ordinateur" width="600"><br><strong>Bibliothèque de films</strong></div> |  |
-| <div align="center"><img src="./assets/screenshots/comics-movie-desktop.webp" alt="Fiche d'un film — ordinateur" width="600"><br><strong>Fiche d'un film</strong></div> |  |
+| <div align="center"><img src="./assets/screenshots/comics-movies-desktop.webp" alt="Bibliothèque de films — ordinateur" width="600"><br><strong>Bibliothèque de films</strong></div> | <div align="center"><img src="./assets/screenshots/comics-movies-mobile.webp" alt="Bibliothèque de films — mobile" width="175"></div> |
+| <div align="center"><img src="./assets/screenshots/comics-movie-desktop.webp" alt="Fiche d'un film — ordinateur" width="600"><br><strong>Fiche d'un film</strong></div> | <div align="center"><img src="./assets/screenshots/comics-movie-mobile.webp" alt="Fiche d'un film — mobile" width="175"></div> |
+| <div align="center"><img src="./assets/screenshots/comics-series-desktop.webp" alt="Fiche d'une série — ordinateur" width="600"><br><strong>Fiche d'une série</strong></div> | <div align="center"><img src="./assets/screenshots/comics-series-mobile.webp" alt="Fiche d'une série — mobile" width="175"></div> |
+| <div align="center"><img src="./assets/screenshots/comics-guide-desktop.webp" alt="Guide TV — ordinateur" width="600"><br><strong>Guide TV</strong></div> | <div align="center"><img src="./assets/screenshots/comics-guide-mobile.webp" alt="Guide TV — mobile" width="175"></div> |
 
 </details>
 
@@ -140,7 +146,7 @@ Pour bloquer une version qui ne changera plus, remplacez les lignes d'ElegantSpi
 
 Collez le contenu de [`ElegantSpider-latest.css`](./Theme/ElegantSpider-latest.css) **sous toutes les lignes `@import`**, et retirez sa propre ligne `@import`. L'extension BD a besoin de ses polices : gardez-la en `@import`, avec les autres.
 
-> **Important :** ElegantSpider doit être chargé **après** ElegantFin et le compagnon jf12, et l'extension BD après ElegantSpider. Si les couleurs restent indigo, vérifiez l'ordre des imports. Gardez le thème sur **Sombre** dans Paramètres → Affichage.
+> **Important :** ElegantSpider doit toujours être chargé **après** ElegantFin et le compagnon jf12, et l'extension BD après ElegantSpider. Si les couleurs restent indigo, vérifiez l'ordre des imports. Gardez le thème sur **Sombre** dans Paramètres → Affichage.
 
 Toutes les variables, le détail de l'extension BD et le dépannage sont dans le [guide d'installation](./docs/INSTALL.fr.md).
 
@@ -159,7 +165,7 @@ Si ElegantSpider vous plaît, pensez à mettre une étoile au dépôt GitHub, et
 - **[ElegantFin](https://github.com/lscambo13/ElegantFin)** par [lscambo13](https://github.com/lscambo13) : le thème de base
 - **[ElegantFin for Jellyfin 12](https://github.com/mihaif7/elegantfin-jf12)** par [mihaif7](https://github.com/mihaif7) : la prise en charge de l'affichage Moderne
 - **Bangers** des auteurs du projet Bangers et **Outfit** des auteurs du projet Outfit : polices de l'extension BD, [SIL OFL 1.1](./assets/fonts/README.md)
-- Les **captures** montrent une bibliothèque de démonstration : des films libres de [Blender Studio](https://studio.blender.org/films/) (*Agent 327*, *Big Buck Bunny*, *Caminandes*, *Cosmos Laundromat*, *Elephants Dream*, *Sintel*, *Spring*, *Tears of Steel*), des classiques du domaine public (*Charade*, *The General*, *His Girl Friday*, *The Kid*, *Metropolis*, *Night of the Living Dead*, *Nosferatu*, *Sherlock Jr.*) et *Pioneer One*. Les affiches et visuels appartiennent à leurs auteurs respectifs
+- Les **captures** montrent une bibliothèque de démonstration : des films libres de [Blender Studio](https://studio.blender.org/films/) (*Agent 327*, *Big Buck Bunny*, *Caminandes*, *Charge*, *Coffee Run*, *Cosmos Laundromat*, *The Daily Dweebs*, *Elephants Dream*, *Glass Half*, *Sintel*, *Spring*, *Sprite Fright*, *Tears of Steel*, *Wing It!*), d'autres films sous licence libre (*The Cosmonaut*, *Nasty Old People*, *Sita Sings the Blues*, *Star Wreck: In the Pirkinning*, *Valkaama*) et la série *Pioneer One*. Les affiches et visuels appartiennent à leurs auteurs respectifs
 
 ## Auteur
 
