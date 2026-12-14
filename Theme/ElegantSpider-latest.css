@@ -198,6 +198,11 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     }
 }
 
+/* --------------------- Carte d'un utilisateur au clavier : mêmes coins arrondis qu'à la souris --------------------- */
+#loginPage .card:focus-visible .cardScalable {
+    border-radius: var(--largeRadius);
+}
+
 /* --------------------- Barres de défilement assorties --------------------- */
 ::-webkit-scrollbar-thumb {
     background: var(--es-red-dark);
