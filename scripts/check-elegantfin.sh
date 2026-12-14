@@ -16,6 +16,7 @@ UPSTREAM_CLASSES=(
     detailButton btnPlay button-submit raised MuiAppBar-root MuiButton-colorPrimary
     button-container play-button detail-button favorite-button
     upNextContainer btnStartNow cardText-first overflowBackdropCard squareCard
+    withTabs padded-bottom-page MuiButton-contained MuiButton-text portraitCard backdropCard originalTitle
 )
 THEME_FILE="${1:-Theme/ElegantSpider-latest.css}"
 shift || true

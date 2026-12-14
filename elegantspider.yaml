@@ -11,7 +11,7 @@ description: A red and midnight-blue colour layer for ElegantFin, with two subtl
 versions:
   - "10.11"
   - "12"
-note: Built on ElegantFin. The Jellyfin 12 variants add the elegantfin-jf12 companion for the Modern layout; pick "+ Media Bar" if you use that plugin. An optional comics add-on (ElegantSpider-comics.css) adds comic-book titles, buttons and card shadows.
+note: Built on ElegantFin. The Jellyfin 12 variants add the elegantfin-jf12 companion for the Modern layout; on Jellyfin 12, pick the "+ Media Bar" variant if you use that plugin (on 10.11, use the plain variant). An optional comics add-on (ElegantSpider-comics.css) adds comic-book titles, buttons and card shadows.
 screenshots:
   - https://raw.githubusercontent.com/StarKev/ElegantSpider/main/assets/screenshots/home-desktop.webp
   - https://raw.githubusercontent.com/StarKev/ElegantSpider/main/assets/screenshots/movies-desktop.webp

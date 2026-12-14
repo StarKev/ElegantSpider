@@ -6,7 +6,7 @@
 
 | Composant | Versions prises en charge |
 |---|---|
-| Jellyfin | 10.11, 12.0 (affichages Moderne et Legacy) |
+| Jellyfin | 10.11 et 12, affichages Moderne et Legacy (testé sur 10.11.11 et 12.4) |
 | ElegantFin | v26.09.05 ou plus récent |
 | Clients | Navigateurs web, application Android Jellyfin, application webOS |
 | Mode du thème | `Sombre` (Paramètres → Affichage → Thème) |
@@ -22,7 +22,8 @@
 /* ElegantFin */
 @import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css");
 
-/* Extension Media Bar d'ElegantFin (seulement si vous utilisez le plugin Media Bar) */
+/* Extension Media Bar d'ElegantFin : uniquement Jellyfin 12 avec le plugin Media Bar
+   (sur 10.11, elle coupe le logo du film) */
 @import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/assets/add-ons/media-bar-plugin-support-latest-min.css");
 
 /* Compagnon Jellyfin 12 d'ElegantFin (Jellyfin 12 uniquement) */
@@ -43,21 +44,40 @@ Collez le même code dans **Paramètres → Affichage → CSS personnalisé**.
 
 ### Option 3 — Version figée
 
-Pour bloquer une version qui ne changera plus, remplacez `@main` par un tag :
+Pour figer la version d'ElegantSpider (ElegantFin et ses compagnons continuent, eux, d'évoluer), remplacez `@main` par un tag :
 
 ```css
 /* ElegantSpider */
-@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.2.0/Theme/ElegantSpider-latest.css");
+@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.2.1/Theme/ElegantSpider-latest.css");
 
 /* Extension BD (optionnelle) */
-@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.2.0/Theme/ElegantSpider-comics.css");
+@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.2.1/Theme/ElegantSpider-comics.css");
 ```
 
 L'extension BD existe à partir de `v1.1.0`.
 
 ### Option 4 — Sans import par URL
 
-Collez le contenu de [`ElegantSpider-latest.css`](../Theme/ElegantSpider-latest.css) **sous toutes les lignes `@import`** (CSS ignore un `@import` placé après une règle), et retirez sa propre ligne `@import`. L'extension BD a besoin de ses polices : gardez-la en `@import`, avec les autres.
+Au lieu de charger ElegantSpider depuis internet à chaque visite, vous copiez son code directement dans Jellyfin. Utile si vous voulez modifier le CSS à la main, ou garder une copie d'ElegantSpider qui ne change jamais toute seule (ElegantFin, lui, continue d'évoluer). **En contrepartie, les mises à jour ne sont plus automatiques :** il faut recopier le fichier à chaque nouvelle version.
+
+1. Ouvrez [`ElegantSpider-latest.css`](../Theme/ElegantSpider-latest.css) et cliquez sur l'icône **Copy raw file**, en haut à droite du code.
+2. Dans la case **CSS personnalisé**, gardez les lignes `@import` d'ElegantFin (et du compagnon jf12 sur Jellyfin 12), mais **retirez la ligne `@import` d'`ElegantSpider-latest.css`**.
+3. Collez le code **sous la dernière ligne `@import`** : CSS ignore un `@import` placé après une règle.
+4. Enregistrez, puis rechargez la page avec Ctrl+F5.
+
+```css
+/* 1. Tous les @import en premier */
+@import url("…ElegantFin…");
+@import url("…compagnon jf12… (Jellyfin 12 uniquement)");
+@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@main/Theme/ElegantSpider-comics.css"); /* si vous voulez l'extension BD */
+
+/* 2. Puis le code copié d'ElegantSpider-latest.css */
+:root {
+    --es-red: hsl(354, 82%, 50%);
+    /* … la suite du fichier … */
+```
+
+L'extension BD reste en `@import`, car elle charge ses polices depuis le dépôt.
 
 ## Extension BD
 

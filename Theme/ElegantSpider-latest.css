@@ -1,6 +1,6 @@
 /* ======================== ELEGANTSPIDER ======================== */
-/* Thème rouge & bleu nuit pour ElegantFin (Jellyfin 12) - GPL-2.0 */
-/* À importer APRÈS ElegantFin et le compagnon jf12 */
+/* Thème rouge & bleu nuit pour ElegantFin (Jellyfin 10.11 et 12) - GPL-2.0 */
+/* À importer APRÈS ElegantFin, et après le compagnon jf12 sur Jellyfin 12 */
 /* ================================================= */
 
 
@@ -165,8 +165,9 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
 }
 
 /* --------------------- Épisode suivant : « Commencer maintenant » réagit au survol (ElegantFin fige le fond en !important) --------------------- */
-.upNextContainer .btnStartNow:hover,
-.upNextContainer .btnStartNow:focus-visible {
+/* :where() : la règle de l'extension BD reste prioritaire, même si le thème est collé après elle (option 4) */
+:where(.upNextContainer) .btnStartNow:hover,
+:where(.upNextContainer) .btnStartNow:focus-visible {
     background: var(--es-red) !important;
 }
 

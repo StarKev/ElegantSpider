@@ -1,5 +1,25 @@
 # Changelog
 
+## v1.2.1
+
+**English** · [Français](#v121--français)
+
+- Fixed: square cards did not get the same shadow with keyboard focus (comics add-on)
+- Fixed: with the theme pasted into Custom CSS (option 4) and the comics add-on on, "Start now" lost its lighter red on hover and the login buttons got a blue outline
+- Guides: the ElegantFin Media Bar add-on is for Jellyfin 12; on 10.11.11 with Media Bar 3.0.2 it cuts off the movie logo
+- Guides: option 4 explained step by step; a pinned version only pins ElegantSpider
+- ElegantFin check watches more classes; jsDelivr purge retries on failure
+- What to check after an upgrade, in CONTRIBUTING.md
+
+### v1.2.1 — Français
+
+- Corrigé : les cartes carrées n'avaient pas la même ombre quand elles sont sélectionnées au clavier (extension BD)
+- Corrigé : avec le thème collé dans le CSS personnalisé (option 4) et l'extension BD activée, « Commencer maintenant » perdait son rouge clair au survol et les boutons de connexion prenaient un contour bleu
+- Guides : l'extension Media Bar d'ElegantFin est réservée à Jellyfin 12 ; sur 10.11.11 avec Media Bar 3.0.2, elle coupe le logo du film
+- Guides : option 4 expliquée pas à pas ; une version figée ne fige qu'ElegantSpider
+- Le contrôle ElegantFin surveille plus de classes ; la purge jsDelivr réessaie en cas d'échec
+- Ce qu'il faut vérifier après une mise à jour, dans CONTRIBUTING.md
+
 ## v1.2.0
 
 **English** · [Français](#v120--français)

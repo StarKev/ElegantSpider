@@ -10,7 +10,7 @@
 
 **English** · [Français](./README.fr.md)
 
-[![Version](https://img.shields.io/badge/version-1.2.0-E8172C.svg)](https://github.com/StarKev/ElegantSpider/releases)
+[![Version](https://img.shields.io/badge/version-1.2.1-E8172C.svg)](https://github.com/StarKev/ElegantSpider/releases)
 [![Jellyfin](https://img.shields.io/badge/Jellyfin-10.11%20%7C%2012-00A4DC.svg)](https://jellyfin.org/)
 [![ElegantFin](https://img.shields.io/badge/ElegantFin-v26.09.05%2B-1D4FD7.svg)](https://github.com/lscambo13/ElegantFin)
 [![jsDelivr](https://img.shields.io/jsdelivr/gh/hm/StarKev/ElegantSpider?label=jsDelivr%20hits&color=E8172C)](https://www.jsdelivr.com/package/gh/StarKev/ElegantSpider)
@@ -111,7 +111,8 @@ Captured with ElegantSpider 1.2.0 in the [awesome-jellyfin theme preview](https:
 /* ElegantFin */
 @import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css");
 
-/* ElegantFin Media Bar add-on (only if you use the Media Bar plugin) */
+/* ElegantFin Media Bar add-on: Jellyfin 12 with the Media Bar plugin only
+   (on 10.11 it cuts off the movie logo) */
 @import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/assets/add-ons/media-bar-plugin-support-latest-min.css");
 
 /* ElegantFin Jellyfin 12 companion (Jellyfin 12 only) */
@@ -132,19 +133,38 @@ Paste the same code into **Settings → Display → Custom CSS**.
 
 ### Option 3 — Pinned version
 
-To lock a version that will not change, replace the ElegantSpider lines with these (drop the add-on lines if you don't use it):
+To lock the ElegantSpider version (ElegantFin and its companions keep evolving), replace the ElegantSpider lines with these (drop the add-on lines if you don't use it):
 
 ```css
 /* ElegantSpider */
-@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.2.0/Theme/ElegantSpider-latest.css");
+@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.2.1/Theme/ElegantSpider-latest.css");
 
 /* Comics add-on (optional) */
-@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.2.0/Theme/ElegantSpider-comics.css");
+@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@v1.2.1/Theme/ElegantSpider-comics.css");
 ```
 
 ### Option 4 — Without a URL import
 
-Paste the contents of [`ElegantSpider-latest.css`](./Theme/ElegantSpider-latest.css) **below all the `@import` lines**, and remove its own `@import` line. The comics add-on needs its fonts: keep it as an `@import`, with the others.
+Instead of loading ElegantSpider from the internet on every visit, you copy its code straight into Jellyfin. Handy if you want to edit the CSS by hand, or keep a copy of ElegantSpider that never changes on its own (ElegantFin still updates). **The trade-off: updates are no longer automatic**, so copy the file again for each new version.
+
+1. Open [`ElegantSpider-latest.css`](./Theme/ElegantSpider-latest.css) and click the **Copy raw file** icon, above the code on the right.
+2. In the **Custom CSS** box, keep the `@import` lines of ElegantFin (and of the jf12 companion on Jellyfin 12), but **remove the `@import` line of `ElegantSpider-latest.css`**.
+3. Paste the code **below the last `@import` line**: CSS ignores an `@import` placed after a rule.
+4. Save, then reload the page with Ctrl+F5.
+
+```css
+/* 1. All the @import lines first */
+@import url("…ElegantFin…");
+@import url("…jf12 companion… (Jellyfin 12 only)");
+@import url("https://cdn.jsdelivr.net/gh/StarKev/ElegantSpider@main/Theme/ElegantSpider-comics.css"); /* if you want the comics add-on */
+
+/* 2. Then the code copied from ElegantSpider-latest.css */
+:root {
+    --es-red: hsl(354, 82%, 50%);
+    /* … rest of the file … */
+```
+
+Keep the comics add-on as an `@import`, because it loads its fonts from the repository.
 
 > **Important:** ElegantSpider must always be loaded **after** ElegantFin and the jf12 companion, and the comics add-on after ElegantSpider. If colors stay indigo, check the import order. Keep the theme set to **Dark** in Settings → Display.
 

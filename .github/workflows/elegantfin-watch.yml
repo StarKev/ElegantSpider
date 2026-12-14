@@ -55,6 +55,6 @@ jobs:
       - name: Purger jsDelivr
         run: |
           for file in ElegantSpider-latest.css ElegantSpider-comics.css; do
-            curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/Theme/$file"
+            curl -fsS --retry 5 --retry-delay 5 --retry-all-errors "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/Theme/$file"
           done
 # =================================================

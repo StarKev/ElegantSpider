@@ -304,6 +304,7 @@ textarea,
     .overflowPortraitCard:hover .cardBox:not(.visualCardBox) .cardScalable,
     .overflowPortraitCard:focus .cardBox:not(.visualCardBox) .cardScalable,
     .squareCard:hover .cardBox:not(.visualCardBox) .cardScalable,
+    .squareCard:focus .cardBox:not(.visualCardBox) .cardScalable,
     .overflowSquareCard:hover .cardBox:not(.visualCardBox) .cardScalable,
     .overflowSquareCard:focus .cardBox:not(.visualCardBox) .cardScalable {
         border-color: transparent !important;
@@ -368,6 +369,11 @@ textarea,
 
 
 /* ======================== PAGE DE CONNEXION ======================== */
+/* --------------------- Boutons secondaires au survol : contour blanc même si le thème est collé après l'extension (option 4) --------------------- */
+#loginPage .raised.emby-button:not(.button-submit):hover {
+    border-color: rgb(255 255 255 / 0.25);
+}
+
 /* --------------------- Titre « Sign in to continue » en Bangers (ElegantFin masque le h1 et le dessine en ::before) --------------------- */
 .manualLoginForm::before,
 .visualLoginForm::before {
