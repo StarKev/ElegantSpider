@@ -144,6 +144,19 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     }
 }
 
+/* --------------------- Navigation au clavier : la carte est entourée d'un lien ou d'un bouton, c'est lui qui prend le focus --------------------- */
+/* :focus-visible seulement : un clic à la souris ne laisse pas la lueur affichée. Règle séparée à cause de :has() */
+.card:has(:focus-visible) .cardBox .cardScalable {
+    box-shadow: 0 3px 8px 1px rgb(var(--es-red-rgb) / 0.7);
+}
+
+/* Boutons (fiche d'un film, connexion...) : rien ne s'affiche au clavier (Jellyfin retire le contour en !important) */
+.detailButton.emby-button:focus-visible,
+.raised.emby-button:focus-visible {
+    outline: 2px solid var(--es-blue) !important;
+    outline-offset: 2px;
+}
+
 /* --------------------- Bande transparente sous l'image d'un film, comme prévu par ElegantFin --------------------- */
 .layout-desktop .detailRibbon,
 .layout-tv .detailRibbon {
@@ -156,7 +169,8 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
 }
 
 /* ElegantFin passe le fond en blanc au survol et à l'appui, et le texte est blanc ici */
-.skip-button:hover {
+.skip-button:hover,
+.skip-button:focus-visible {
     background-color: var(--es-red-hover);
 }
 

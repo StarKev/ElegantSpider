@@ -146,8 +146,11 @@ textarea,
 }
 
 .btnPlay.detailButton:hover,
+.btnPlay.detailButton:focus-visible,
 .button-submit:hover,
-.upNextContainer .btnStartNow:hover {
+.button-submit:focus-visible,
+.upNextContainer .btnStartNow:hover,
+.upNextContainer .btnStartNow:focus-visible {
     transform: translate(-2px, -2px);
     box-shadow: var(--es-hard-shadow-big);
 }
@@ -263,6 +266,11 @@ textarea,
     background: rgb(var(--es-blue-rgb, 29 79 215) / 0.35);
     border: 2px solid rgb(255 255 255 / 0.25);
 }
+
+.detailButton:not(.btnPlay):focus-visible {
+    background: var(--es-blue);
+    border-color: #fff;
+}
 /* ================================================= */
 
 
@@ -278,6 +286,15 @@ textarea,
     .card:hover .cardBox:not(.visualCardBox) .cardScalable,
     .card:focus .cardBox:not(.visualCardBox) .cardScalable {
         border-color: transparent !important;
+        translate: -2px -2px;
+        box-shadow: 7px 7px 0 var(--es-blue);
+        transform: none;
+    }
+}
+
+/* Au clavier, le focus est sur un élément à l'intérieur de la carte. Règles séparées : un navigateur sans :has() les ignore seules */
+@media (hover: hover) {
+    .card:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable {
         translate: -2px -2px;
         box-shadow: 7px 7px 0 var(--es-blue);
         transform: none;
@@ -308,6 +325,15 @@ textarea,
     .overflowSquareCard:hover .cardBox:not(.visualCardBox) .cardScalable,
     .overflowSquareCard:focus .cardBox:not(.visualCardBox) .cardScalable {
         border-color: transparent !important;
+        box-shadow: 6px 6px 0 var(--es-blue);
+    }
+}
+
+@media (hover: hover) {
+    .portraitCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable,
+    .overflowPortraitCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable,
+    .squareCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable,
+    .overflowSquareCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable {
         box-shadow: 6px 6px 0 var(--es-blue);
     }
 }
