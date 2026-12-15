@@ -4,7 +4,7 @@
 
 **English** · [Français](#v121--français)
 
-- Fixed: keyboard navigation (Tab) now shows an effect on posters, buttons (movie page, login) and "Skip intro"
+- Fixed: keyboard navigation (Tab) now looks like mouse hover (buttons, header icons, posters, login, "Skip intro")
 - Fixed: with the theme pasted into Custom CSS (option 4) and the comics add-on on, "Start now" lost its lighter red on hover and the login buttons got a blue outline
 - Guides: the ElegantFin Media Bar add-on is for Jellyfin 12; on 10.11.11 with Media Bar 3.0.2 it cuts off the movie logo
 - Guides: option 4 explained step by step; a pinned version only pins ElegantSpider
@@ -13,7 +13,7 @@
 
 ### v1.2.1 — Français
 
-- Corrigé : la navigation au clavier (Tab) montre maintenant un effet sur les affiches, les boutons (fiche d'un film, connexion) et « Passer l'intro »
+- Corrigé : la navigation au clavier (Tab) a maintenant le même rendu que le survol à la souris (boutons, icônes du haut, affiches, connexion, « Passer l'intro »)
 - Corrigé : avec le thème collé dans le CSS personnalisé (option 4) et l'extension BD activée, « Commencer maintenant » perdait son rouge clair au survol et les boutons de connexion prenaient un contour bleu
 - Guides : l'extension Media Bar d'ElegantFin est réservée à Jellyfin 12 ; sur 10.11.11 avec Media Bar 3.0.2, elle coupe le logo du film
 - Guides : option 4 expliquée pas à pas ; une version figée ne fige qu'ElegantSpider

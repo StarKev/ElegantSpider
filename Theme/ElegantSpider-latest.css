@@ -198,6 +198,81 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     }
 }
 
+:where(#loginPage) .raised:not(.button-submit):focus-visible {
+    background: rgb(var(--es-blue-rgb) / 0.3);
+    border-color: rgb(var(--es-blue-rgb) / 0.6);
+}
+
+:where(#loginPage) .button-submit:focus-visible {
+    background: var(--es-red) !important;
+}
+
+/* --------------------- Au clavier, même rendu qu'à la souris (ElegantFin ne l'écrit que pour :hover) --------------------- */
+/* Icônes du haut, flèches de défilement, menu des affiches, boutons ronds des fiches et lien d'un plugin : fond rouge */
+.headerButton:focus-visible,
+.MuiAppBar-root .MuiIconButton-root:focus-visible,
+.emby-scrollbuttons-button:focus-visible,
+.cardOverlayButton:not(.cardOverlayFab-primary):focus-visible,
+.detailButton.emby-button:not(.btnPlay):focus-visible,
+.seerr-link:focus-visible {
+    background: var(--es-red) !important;
+    color: #fff !important;
+}
+
+/* Onglets du haut ; :where() laisse la priorité à l'extension BD, qui a son propre style d'onglets */
+:where(.MuiAppBar-root) a:where(.MuiButton-colorInherit:not([href="#/"])):focus-visible {
+    background: var(--es-red) !important;
+    border-color: #fff;
+    color: #fff !important;
+}
+
+/* Affiches : contour rouge et léger agrandissement ; carte d'un utilisateur : lueur seule */
+.card:has(:focus-visible) .cardScalable {
+    border-color: var(--es-red) !important;
+    transform: scale(1.02);
+}
+
+:where(#loginPage) .card:focus-visible .cardBox .cardScalable {
+    border-color: var(--darkerBorderColor) !important;
+    box-shadow: 0 3px 8px 1px rgb(var(--es-red-rgb) / 0.7);
+}
+
+/* Titres de sections et noms sur les fiches : texte éclairci */
+.sectionTitleTextButton:focus-visible {
+    color: #fff !important;
+}
+
+.itemDetailsGroup .button-link:focus-visible {
+    color: var(--textColor) !important;
+}
+
+/* Affiches : léger agrandissement de l'image, et bouton Lecture agrandi en rouge vif */
+@media (hover: hover) {
+    a.cardImageContainer:focus-visible {
+        transform: scale(1.025);
+    }
+}
+
+.cardOverlayFab-primary:where(:focus-visible) {
+    background: var(--es-red) !important;
+    transform: scale(1.4) !important;
+}
+
+/* Barre d'outils des bibliothèques : bouton groupé et lettres */
+.MuiButtonGroup-grouped.MuiButton-contained:focus-visible {
+    background-color: rgb(0 0 0 / 0.12) !important;
+}
+
+.MuiToggleButtonGroup-grouped:focus-visible {
+    background-color: rgb(226 230 240 / 0.08);
+}
+
+/* Flèches de la bannière Media Bar */
+#slides-container .arrow:focus-visible {
+    background: rgb(10 12 18 / 0.72);
+    border-color: rgb(255 255 255 / 0.6);
+}
+
 /* --------------------- Carte d'un utilisateur au clavier : mêmes coins arrondis qu'à la souris --------------------- */
 #loginPage .card:focus-visible .cardScalable {
     border-radius: var(--largeRadius);

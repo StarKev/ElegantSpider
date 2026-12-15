@@ -123,7 +123,8 @@ textarea,
     letter-spacing: 0.06em;
 }
 
-.MuiButton-contained.MuiButton-colorPrimary:not(.MuiButtonGroup-grouped):hover {
+.MuiButton-contained.MuiButton-colorPrimary:not(.MuiButtonGroup-grouped):hover,
+.MuiButton-contained.MuiButton-colorPrimary:not(.MuiButtonGroup-grouped):focus-visible {
     box-shadow: var(--es-hard-shadow-big);
 }
 
@@ -155,7 +156,8 @@ textarea,
     box-shadow: var(--es-hard-shadow-big);
 }
 
-.raised.emby-button:not(.button-submit):hover {
+.raised.emby-button:not(.button-submit):hover,
+.raised.emby-button:not(.button-submit):focus-visible {
     background-color: var(--es-blue);
 }
 
@@ -230,7 +232,8 @@ textarea,
 }
 
 /* Pas de glissement au survol : le bouton touche le bord de son cadre, qui le coupait */
-.button-container .play-button:hover {
+.button-container .play-button:hover,
+.button-container .play-button:focus-visible {
     transform: none;
 }
 
@@ -248,7 +251,9 @@ textarea,
 }
 
 .button-container .detail-button:hover,
-.button-container .favorite-button:hover {
+.button-container .detail-button:focus-visible,
+.button-container .favorite-button:hover,
+.button-container .favorite-button:focus-visible {
     background: var(--es-blue) !important;
 }
 
@@ -267,10 +272,6 @@ textarea,
     border: 2px solid rgb(255 255 255 / 0.25);
 }
 
-.detailButton:not(.btnPlay):focus-visible {
-    background: var(--es-blue);
-    border-color: #fff;
-}
 /* ================================================= */
 
 
@@ -380,7 +381,8 @@ textarea,
     transition: transform 0.15s, background 0.15s;
 }
 
-.cardOverlayFab-primary:hover {
+.cardOverlayFab-primary:hover,
+.cardOverlayFab-primary:focus-visible {
     background-color: var(--es-red-hover) !important; /* ElegantFin impose la couleur en !important */
     background-image: none;
     transform: scale(1.08);
@@ -396,7 +398,8 @@ textarea,
 
 /* ======================== PAGE DE CONNEXION ======================== */
 /* --------------------- Boutons secondaires au survol : contour blanc même si le thème est collé après l'extension (option 4) --------------------- */
-#loginPage .raised.emby-button:not(.button-submit):hover {
+#loginPage .raised.emby-button:not(.button-submit):hover,
+#loginPage .raised.emby-button:not(.button-submit):focus-visible {
     border-color: rgb(255 255 255 / 0.25);
 }
 
