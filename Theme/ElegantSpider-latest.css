@@ -286,6 +286,22 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     border-color: rgb(255 255 255 / 0.6);
 }
 
+/* Infos et cœur de la bannière ; :where() laisse la priorité à l'extension BD */
+:where(#slides-container) .detail-button:focus-visible,
+:where(#slides-container) .favorite-button:focus-visible {
+    background: rgb(0 0 0 / 0.7);
+    border-color: rgb(255 255 255 / 0.7);
+}
+
+/* Affiches et épisodes : même flou qu'au survol */
+.cardOverlayContainer:has(> button:focus-visible) {
+    backdrop-filter: var(--blurDefault);
+}
+
+.listItem-largeImage:has(:focus-visible) {
+    backdrop-filter: var(--blurLargest);
+}
+
 /* --------------------- Carte d'un utilisateur au clavier : mêmes coins arrondis qu'à la souris --------------------- */
 #loginPage .card:focus-visible .cardScalable {
     border-radius: var(--largeRadius);
