@@ -32,6 +32,7 @@ The weekly "ElegantFin watch" action only looks for names in ElegantFin's CSS. I
 - **ElegantFin, jf12 or Media Bar release:** run the action by hand (**Actions → ElegantFin watch → Run workflow**).
 - **Media Bar plugin update:** also look at the home page banner (movie logo, buttons), on desktop and phone. The action cannot see a broken layout.
 - **Major Jellyfin upgrade:** check by eye, on desktop and phone, with and without the add-on: login, home, a library, a movie page, a show page, video playback ("Skip intro", "Start now").
+- **Keyboard (after any of the above):** move with **Tab** and compare with the mouse, element by element. ElegantFin and Jellyfin often write an effect for `:hover` only, and the action cannot see it.
 - **Minor Jellyfin update:** nothing to do unless something looks wrong.
 - **Long break:** GitHub turns scheduled actions off after 60 days without any commit. Turn it back on from the **Actions** tab.
 

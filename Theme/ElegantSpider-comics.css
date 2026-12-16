@@ -302,6 +302,11 @@ textarea,
     }
 }
 
+/* Carte d'un utilisateur au clavier : sans cadre comme à la souris, même si le thème est collé après (option 4) */
+#loginPage .card:focus-visible .cardBox:not(.visualCardBox) .cardScalable {
+    border-color: transparent !important;
+}
+
 /* --------------------- Pas d'agrandissement d'ElegantFin au survol : la carte glisse en diagonale sans déformer l'ombre --------------------- */
 .card-hoverable:hover .cardBox:not(.visualCardBox) .cardScalable {
     transform: none;

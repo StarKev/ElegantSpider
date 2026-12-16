@@ -233,7 +233,8 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     transform: scale(1.02);
 }
 
-:where(#loginPage) .card:focus-visible .cardBox .cardScalable {
+/* :not(.visualCardBox) : même poids que la bordure blanche d'ElegantFin, pour passer devant */
+:where(#loginPage) .card:focus-visible .cardBox:not(.visualCardBox) .cardScalable {
     border-color: var(--darkerBorderColor) !important;
     box-shadow: 0 3px 8px 1px rgb(var(--es-red-rgb) / 0.7);
 }
