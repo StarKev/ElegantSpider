@@ -169,7 +169,10 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
 }
 
 /* ElegantFin passe le fond en blanc au survol et à l'appui, et le texte est blanc ici */
-.skip-button:hover,
+.skip-button:hover {
+    background-color: var(--es-red-hover);
+}
+
 .skip-button:focus-visible {
     background-color: var(--es-red-hover);
 }
@@ -180,7 +183,10 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
 
 /* --------------------- Épisode suivant : « Commencer maintenant » réagit au survol (ElegantFin fige le fond en !important) --------------------- */
 /* :where() : la règle de l'extension BD reste prioritaire, même si le thème est collé après elle (option 4) */
-:where(.upNextContainer) .btnStartNow:hover,
+:where(.upNextContainer) .btnStartNow:hover {
+    background: var(--es-red) !important;
+}
+
 :where(.upNextContainer) .btnStartNow:focus-visible {
     background: var(--es-red) !important;
 }
@@ -331,13 +337,17 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     box-shadow: none;
 }
 
-.MuiPopover-paper .MuiAccordionSummary-root:hover,
+.MuiPopover-paper .MuiAccordionSummary-root:hover {
+    background: var(--activeBackgroundColor);
+}
+
 .MuiPopover-paper .MuiAccordionSummary-root:focus-visible {
     background: var(--activeBackgroundColor);
 }
 
 /* --------------------- Barres de défilement assorties --------------------- */
 /* Le thème sombre de Jellyfin fixe un gris sur « * » ; les navigateurs récents ignorent alors les règles ::-webkit- */
+/* Contrepartie acceptée : dans ces navigateurs, la barre n'a ni coins arrondis ni rouge plus vif au survol */
 html,
 html * {
     scrollbar-color: var(--es-red-dark) transparent;

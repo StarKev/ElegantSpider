@@ -107,7 +107,10 @@ textarea,
 }
 
 /* « Commencer maintenant » (épisode suivant) : rouge vif au survol */
-.upNextContainer .btnStartNow:hover,
+.upNextContainer .btnStartNow:hover {
+    background: var(--es-red-hover) !important;
+}
+
 .upNextContainer .btnStartNow:focus-visible {
     background: var(--es-red-hover) !important;
 }
@@ -123,7 +126,10 @@ textarea,
     letter-spacing: 0.06em;
 }
 
-.MuiButton-contained.MuiButton-colorPrimary:not(.MuiButtonGroup-grouped):hover,
+.MuiButton-contained.MuiButton-colorPrimary:not(.MuiButtonGroup-grouped):hover {
+    box-shadow: var(--es-hard-shadow-big);
+}
+
 .MuiButton-contained.MuiButton-colorPrimary:not(.MuiButtonGroup-grouped):focus-visible {
     box-shadow: var(--es-hard-shadow-big);
 }
@@ -147,16 +153,23 @@ textarea,
 }
 
 .btnPlay.detailButton:hover,
-.btnPlay.detailButton:focus-visible,
 .button-submit:hover,
+.upNextContainer .btnStartNow:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: var(--es-hard-shadow-big);
+}
+
+.btnPlay.detailButton:focus-visible,
 .button-submit:focus-visible,
-.upNextContainer .btnStartNow:hover,
 .upNextContainer .btnStartNow:focus-visible {
     transform: translate(-2px, -2px);
     box-shadow: var(--es-hard-shadow-big);
 }
 
-.raised.emby-button:not(.button-submit):hover,
+.raised.emby-button:not(.button-submit):hover {
+    background-color: var(--es-blue);
+}
+
 .raised.emby-button:not(.button-submit):focus-visible {
     background-color: var(--es-blue);
 }
@@ -205,7 +218,13 @@ textarea,
     transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
 }
 
-.MuiAppBar-root a.MuiButton-colorInherit:not([href="#/"]):hover,
+.MuiAppBar-root a.MuiButton-colorInherit:not([href="#/"]):hover {
+    border-color: #fff;
+    box-shadow: var(--es-hard-shadow) !important;
+    transform: translate(-1px, -1px);
+    color: #fff;
+}
+
 .MuiAppBar-root a.MuiButton-colorInherit:not([href="#/"]):focus-visible {
     border-color: #fff;
     box-shadow: var(--es-hard-shadow) !important;
@@ -232,7 +251,10 @@ textarea,
 }
 
 /* Pas de glissement au survol : le bouton touche le bord de son cadre, qui le coupait */
-.button-container .play-button:hover,
+.button-container .play-button:hover {
+    transform: none;
+}
+
 .button-container .play-button:focus-visible {
     transform: none;
 }
@@ -251,8 +273,11 @@ textarea,
 }
 
 .button-container .detail-button:hover,
+.button-container .favorite-button:hover {
+    background: var(--es-blue) !important;
+}
+
 .button-container .detail-button:focus-visible,
-.button-container .favorite-button:hover,
 .button-container .favorite-button:focus-visible {
     background: var(--es-blue) !important;
 }
@@ -294,17 +319,17 @@ textarea,
 }
 
 /* Au clavier, le focus est sur un élément à l'intérieur de la carte. Règles séparées : un navigateur sans :has() les ignore seules */
-@media (hover: hover) {
-    .card:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable {
-        translate: -2px -2px;
-        box-shadow: 7px 7px 0 var(--es-blue);
-        transform: none;
-    }
+/* Hors @media (hover) : une tablette avec clavier ou une TV n'a pas de survol, mais a un focus */
+.card:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable {
+    translate: -2px -2px;
+    box-shadow: 7px 7px 0 var(--es-blue);
+    transform: none;
 }
 
-/* Carte d'un utilisateur au clavier : sans cadre comme à la souris, même si le thème est collé après (option 4) */
+/* Carte d'un utilisateur au clavier : même rendu qu'à la souris, même si le thème est collé après (option 4) */
 #loginPage .card:focus-visible .cardBox:not(.visualCardBox) .cardScalable {
     border-color: transparent !important;
+    box-shadow: 6px 6px 0 var(--es-blue);
 }
 
 /* --------------------- Pas d'agrandissement d'ElegantFin au survol : la carte glisse en diagonale sans déformer l'ombre --------------------- */
@@ -335,13 +360,11 @@ textarea,
     }
 }
 
-@media (hover: hover) {
-    .portraitCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable,
-    .overflowPortraitCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable,
-    .squareCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable,
-    .overflowSquareCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable {
-        box-shadow: 6px 6px 0 var(--es-blue);
-    }
+.portraitCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable,
+.overflowPortraitCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable,
+.squareCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable,
+.overflowSquareCard:has(:focus-visible) .cardBox:not(.visualCardBox) .cardScalable {
+    box-shadow: 6px 6px 0 var(--es-blue);
 }
 
 /* --------------------- Espace sous les cartes : les accents et les points des titres ne touchent pas l'ombre --------------------- */
@@ -386,7 +409,12 @@ textarea,
     transition: transform 0.15s, background 0.15s;
 }
 
-.cardOverlayFab-primary:hover,
+.cardOverlayFab-primary:hover {
+    background-color: var(--es-red-hover) !important; /* ElegantFin impose la couleur en !important */
+    background-image: none;
+    transform: scale(1.08);
+}
+
 .cardOverlayFab-primary:focus-visible {
     background-color: var(--es-red-hover) !important; /* ElegantFin impose la couleur en !important */
     background-image: none;
@@ -403,7 +431,10 @@ textarea,
 
 /* ======================== PAGE DE CONNEXION ======================== */
 /* --------------------- Boutons secondaires au survol : contour blanc même si le thème est collé après l'extension (option 4) --------------------- */
-#loginPage .raised.emby-button:not(.button-submit):hover,
+#loginPage .raised.emby-button:not(.button-submit):hover {
+    border-color: rgb(255 255 255 / 0.25);
+}
+
 #loginPage .raised.emby-button:not(.button-submit):focus-visible {
     border-color: rgb(255 255 255 / 0.25);
 }
