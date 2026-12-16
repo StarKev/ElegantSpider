@@ -238,6 +238,18 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     box-shadow: 0 3px 8px 1px rgb(var(--es-red-rgb) / 0.7);
 }
 
+/* Lignes de liste (épisodes, chansons) : même fond qu'au survol quand un élément de la ligne a le focus */
+.listItem:has(:focus-visible) {
+    background: var(--activeBackgroundColor) !important;
+    border-radius: 0.7em;
+    color: var(--hoverTextColor) !important;
+}
+
+.listItem:has(:focus-visible) .listItemBodyText,
+.listItem:has(:focus-visible) .secondary {
+    color: var(--hoverTextColor) !important;
+}
+
 /* Titres de sections et noms sur les fiches : texte éclairci */
 .sectionTitleTextButton:focus-visible {
     color: #fff !important;
