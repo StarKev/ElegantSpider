@@ -208,7 +208,8 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
 }
 
 /* --------------------- Au clavier, même rendu qu'à la souris (ElegantFin ne l'écrit que pour :hover) --------------------- */
-/* Icônes du haut, flèches de défilement, menu des affiches, boutons ronds des fiches et lien d'un plugin : fond rouge */
+/* Boutons à icône (dont la barre de lecture), icônes du haut, flèches de défilement, boutons ronds des fiches et lien d'un plugin : fond rouge */
+.paper-icon-button-light:focus-visible:not(:disabled):not(.cardOverlayFab-primary):not(.alphaPickerButton),
 .headerButton:focus-visible,
 .MuiAppBar-root .MuiIconButton-root:focus-visible,
 .emby-scrollbuttons-button:focus-visible,
