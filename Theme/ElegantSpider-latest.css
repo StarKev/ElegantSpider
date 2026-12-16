@@ -318,11 +318,34 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     border-radius: var(--largeRadius);
 }
 
+/* --------------------- Panneau des filtres : même habillage que les autres menus (ElegantFin ne le stylise pas) --------------------- */
+.MuiPopover-paper:has(.MuiAccordion-root) {
+    background: var(--drawerColor) !important;
+    border: var(--defaultBorder);
+    border-radius: var(--largeRadius);
+    backdrop-filter: var(--blurDefault);
+}
+
+.MuiPopover-paper .MuiAccordion-root {
+    background: transparent;
+    box-shadow: none;
+}
+
+.MuiPopover-paper .MuiAccordionSummary-root:hover,
+.MuiPopover-paper .MuiAccordionSummary-root:focus-visible {
+    background: var(--activeBackgroundColor);
+}
+
 /* --------------------- Barres de défilement assorties --------------------- */
 /* Le thème sombre de Jellyfin fixe un gris sur « * » ; les navigateurs récents ignorent alors les règles ::-webkit- */
 html,
 html * {
     scrollbar-color: var(--es-red-dark) transparent;
+}
+
+/* Barre de la page : transparente, elle montrerait un fond presque noir ; on lui donne le bleu nuit du thème */
+html {
+    scrollbar-color: var(--es-red-dark) var(--es-navy-2);
 }
 
 /* Navigateurs sans scrollbar-color (anciennes TV) */
