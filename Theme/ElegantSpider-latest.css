@@ -319,6 +319,13 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
 }
 
 /* --------------------- Barres de défilement assorties --------------------- */
+/* Le thème sombre de Jellyfin fixe un gris sur « * » ; les navigateurs récents ignorent alors les règles ::-webkit- */
+html,
+html * {
+    scrollbar-color: var(--es-red-dark) transparent;
+}
+
+/* Navigateurs sans scrollbar-color (anciennes TV) */
 ::-webkit-scrollbar-thumb {
     background: var(--es-red-dark);
     border-radius: 8px;
