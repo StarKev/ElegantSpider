@@ -286,10 +286,16 @@ body:has(.MuiAppBar-root):has(.page.withTabs:not(.hide)) .backgroundContainer.wi
     border-color: rgb(255 255 255 / 0.6);
 }
 
-/* Cœur de la bannière : fond sombre ; Infos : fond rouge ; l'extension BD garde la priorité */
+/* Cœur de la bannière : teinte claire ; Infos : fond rouge ; l'extension BD garde la priorité */
 :where(#slides-container) .favorite-button:focus-visible {
-    background: rgb(0 0 0 / 0.7);
+    background: var(--dimTextColor);
+    color: var(--zeroContrastColor);
     border-color: rgb(255 255 255 / 0.7);
+}
+
+/* « Cacher » (épisode suivant) : même gris qu'au survol */
+:where(.upNextContainer) .raised:not(.btnStartNow):focus-visible {
+    background: var(--jf-palette-Button-inheritContainedHoverBg, #616161);
 }
 
 :where(#slides-container .detailButton).detail-button:focus-visible {
