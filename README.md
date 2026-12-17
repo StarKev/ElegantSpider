@@ -8,6 +8,8 @@
 <br>
 </h1>
 
+*Dress your Jellyfin with elegance, in a spider's red and blue.*
+
 **English** · [Français](./README.fr.md)
 
 [![Version](https://img.shields.io/badge/version-1.2.1-E8172C.svg)](https://github.com/StarKev/ElegantSpider/releases)

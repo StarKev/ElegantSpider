@@ -8,6 +8,8 @@
 <br>
 </h1>
 
+*Habille ton Jellyfin avec élégance, aux couleurs de l'araignée.*
+
 [English](./README.md) · **Français**
 
 [![Version](https://img.shields.io/badge/version-1.2.1-E8172C.svg)](https://github.com/StarKev/ElegantSpider/releases)
